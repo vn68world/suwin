@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Bài Liêng: Nhận diện bốn nhóm bài</title>
+  <desc id="desc">Minh họa Sáp, Liêng, Ảnh và Điểm bằng các lá bài mẫu trên nền đỏ vàng.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#21090e"/><stop offset=".55" stop-color="#58151c"/><stop offset="1" stop-color="#210a0d"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0a6"/><stop offset=".48" stop-color="#e7ad37"/><stop offset="1" stop-color="#9c581b"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="600" rx="30" fill="url(#bg)"/>
+  <path d="M35 78Q600 8 1165 78M35 522q565 70 1130 0" fill="none" stroke="#c88d31" stroke-opacity=".35" stroke-width="2"/>
+  <text x="600" y="83" text-anchor="middle" fill="url(#gold)" font-family="Arial,sans-serif" font-size="42" font-weight="800">BÀI LIÊNG · BỐN NHÓM BÀI</text>
+  <g filter="url(#shadow)" font-family="Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(75 132)"><rect width="245" height="340" rx="20" fill="#fff9ed" stroke="#e7b64d" stroke-width="6"/><text x="122" y="112" fill="#aa202b" font-size="66" font-weight="800">7 7 7</text><text x="122" y="226" fill="#67141b" font-size="34" font-weight="800">SÁP</text><text x="122" y="278" fill="#5a4a3c" font-size="21">Ba lá cùng giá trị</text></g>
+    <g transform="translate(355 132)"><rect width="245" height="340" rx="20" fill="#fff9ed" stroke="#e7b64d" stroke-width="6"/><text x="122" y="112" fill="#202b42" font-size="66" font-weight="800">5 6 7</text><text x="122" y="226" fill="#67141b" font-size="34" font-weight="800">LIÊNG</text><text x="122" y="278" fill="#5a4a3c" font-size="21">Ba lá liên tiếp</text></g>
+    <g transform="translate(635 132)"><rect width="245" height="340" rx="20" fill="#fff9ed" stroke="#e7b64d" stroke-width="6"/><text x="122" y="112" fill="#aa202b" font-size="62" font-weight="800">J Q K</text><text x="122" y="226" fill="#67141b" font-size="34" font-weight="800">ẢNH</text><text x="122" y="278" fill="#5a4a3c" font-size="21">Ba lá hình người</text></g>
+    <g transform="translate(915 132)"><rect width="210" height="340" rx="20" fill="#fff9ed" stroke="#e7b64d" stroke-width="6"/><text x="105" y="112" fill="#202b42" font-size="62" font-weight="800">4 7 A</text><text x="105" y="226" fill="#67141b" font-size="34" font-weight="800">ĐIỂM</text><text x="105" y="278" fill="#5a4a3c" font-size="20">Tính hàng đơn vị</text></g>
+  </g>
+  <text x="600" y="554" text-anchor="middle" fill="#f0d799" font-family="Arial,sans-serif" font-size="19">Thứ hạng và cách xử lý có thể khác theo luật của từng phiên bản</text>
+</svg>

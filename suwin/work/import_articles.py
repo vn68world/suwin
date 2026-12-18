@@ -9,6 +9,8 @@ from docx.text.paragraph import Paragraph
 from docx.table import Table
 from html import escape
 import json, re
+from link_utils import clean_tracking_links
+from quote_styles import is_quote_style
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'article'
@@ -22,6 +24,7 @@ FILES = {
     'choi-co-trach-nhiem.docx': 'choi-co-trach-nhiem.html',
     'tai-sunwin.docx': 'tai-sunwin.html',
     'tien-len-mien-nam.docx': 'tien-len-mien-nam.html',
+    'bai-lieng.docx': 'bai-lieng.html',
     'dieu-khoan-dieu-kien.docx': 'dieu-khoan-dieu-kien.html',
 }
 
@@ -65,7 +68,7 @@ def paragraph_html(p, doc):
         lambda match: match.group(2)+f'<a href="{match.group(1)}">',
         html,
     )
-    return html
+    return clean_tracking_links(html)
 
 
 def paragraph_indent(p):
@@ -202,11 +205,9 @@ def body_blocks(doc):
             indent=paragraph_indent(p)
             if ni:
                 item.update(ni, listTag=listmap.get((ni['numId'],ni['level']),'ul'))
-            # A left-inset body paragraph is a source callout. Right-only
-            # insets merely narrow ordinary prose; numbered/bulleted items
-            # have already been handled above.
-            elif tag=='p' and indent.get('left',0)>0:
-                item.update(type='quote',tag='blockquote',indent=indent)
+            # Indentation alone does not identify a quotation in Word.
+            elif tag=='p' and is_quote_style(style):
+                item.update(type='quote',tag='blockquote')
             elif p.alignment is not None:
                 item['align']=str(p.alignment).split('.')[-1].lower()
             if indent and item['type']!='quote': item['indent']=indent

@@ -3,6 +3,8 @@ from html import escape
 import json
 import re
 from urllib.parse import urlparse
+from link_utils import clean_tracking_links
+from image_sizes import webp_size
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://sunwingame.co.com/"
@@ -20,11 +22,17 @@ PAGES = [
     ("choi-co-trach-nhiem.html", "Chơi có trách nhiệm – Giới hạn và an toàn cùng SUNWIN", "Các nguyên tắc giải trí có trách nhiệm, nhận biết dấu hiệu mất kiểm soát và tìm kiếm hỗ trợ phù hợp.", "CHƠI CÓ TRÁCH NHIỆM", "Giải trí có trách nhiệm"),
     ("dieu-khoan-dieu-kien.html", "Điều khoản và điều kiện SUNWIN – Bản mẫu website", "Điều khoản mẫu cho website demo SUNWIN, gồm phạm vi sử dụng, trách nhiệm và lưu ý pháp lý.", "ĐIỀU KHOẢN & ĐIỀU KIỆN", "Điều khoản sử dụng"),
     ("tai-sunwin.html", "Tải Sunwin an toàn trên Android, iOS và PC: kiểm tra nguồn tải", "Tải Sunwin trên Android, iOS và PC? Xem cách nhận biết nguồn chính thức, lưu ý khi cài đặt, xử lý lỗi thường gặp và bảo vệ tài khoản trước khi sử dụng.", "TẢI SUNWIN", "Tải Sunwin trên Android, iOS và PC: hướng dẫn và lưu ý an toàn"),
+    ("bai-lieng.html", "Bài Liêng: Hiểu Luật, Nhận Biết Bộ Mạnh Và Cách Tính Điểm", "Tìm hiểu luật Bài Liêng, cách nhận biết Sáp, Liêng, Ảnh, Điểm và so sánh các bộ bài. Xem ví dụ tính điểm dễ hiểu, đối chiếu quy tắc từng phiên bản cụ thể!", "BÀI LIÊNG", "Bài Liêng: Luật Chơi, Thứ Tự Bộ Bài Và Cách So Điểm Chuẩn Xác"),
     ("tien-len-mien-nam.html", "Tiến Lên Miền Nam: Cách Đánh, Ghép Bộ Và Chặt Heo Đúng Luật", "Tiến Lên Miền Nam có những bộ bài nào, so sánh ra sao và khi nào chặt Heo? Xem luật chơi, cách đánh theo lượt cùng những trường hợp đặc biệt thường gặp.", "TIẾN LÊN MIỀN NAM", "Tiến Lên Miền Nam: Luật Chơi, Cách Đánh Và Quy Tắc Các Bộ Bài"),
 ]
 NAV = [(row[0], row[3]) for row in PAGES[:7]]
-FOOT = [(row[0], row[3]) for row in PAGES[7:] if row[0] != "tai-sunwin.html"]
-BLOG_PAGES = {"tai-sunwin.html", "tien-len-mien-nam.html"}
+FOOT = [(row[0], row[3]) for row in PAGES[7:12]]
+BLOG_PAGES = {"tai-sunwin.html", "tien-len-mien-nam.html", "bai-lieng.html"}
+BLOG_PARENT_LABELS = {
+    "tai-sunwin.html": "SUNWIN",
+    "tien-len-mien-nam.html": "Game Bài SUNWIN",
+    "bai-lieng.html": "Game Bài SUNWIN",
+}
 UPDATED = {
     "index.html": "2026-04-24",
     "game-bai.html": "2026-05-05",
@@ -32,14 +40,15 @@ UPDATED = {
     "ban-ca.html": "2026-07-21",
     "tai-xiu.html": "2026-08-12",
     "xoc-dia.html": "2026-09-01",
-    "huong-dan.html": "2026-09-24",
+    "huong-dan.html": "2026-12-17",
     "gioi-thieu.html": "2026-10-02",
     "lien-he.html": "2026-10-30",
     "chinh-sach-bao-mat.html": "2026-11-12",
     "choi-co-trach-nhiem.html": "2026-07-31",
     "dieu-khoan-dieu-kien.html": "2026-06-19",
     "tai-sunwin.html": "2026-12-02",
-    "tien-len-mien-nam.html": "2026-12-11",
+    "tien-len-mien-nam.html": "2026-12-17",
+    "bai-lieng.html": "2026-12-17",
 }
 
 def site_path(file):
@@ -68,6 +77,12 @@ def nofollow_external(html):
     return re.sub(r'<a\b[^>]*>',update,html,flags=re.I)
 
 ARTICLE_DATA = json.loads((Path(__file__).parent / "article_content.json").read_text(encoding="utf-8"))
+QUOTE_OVERRIDES = {
+    page: set(texts)
+    for page, texts in json.loads(
+        (Path(__file__).parent / "legacy_quote_overrides.json").read_text(encoding="utf-8")
+    ).items()
+}
 
 def find_faq_pairs(blocks):
     pairs={}
@@ -103,7 +118,11 @@ def render_article(blocks, images, page, faq_pairs):
                 print(f"Missing article image for {page}: {src}")
                 continue
             subject = image.get("subject") or image.get("caption") or image.get("alt", "")
-            result.append(f'<figure class="article-figure"><img src="assets/{escape(src, quote=True)}" alt="{escape(image.get("alt", ""), quote=True)}" title="{escape(image.get("title", ""), quote=True)}" data-subject="{escape(subject, quote=True)}" loading="lazy" decoding="async"><figcaption>{escape(subject)}</figcaption></figure>')
+            size = webp_size(ROOT / "assets" / src) if page in BLOG_PAGES else None
+            dimensions = f' width="{size[0]}" height="{size[1]}"' if size else ''
+            is_feature = page in BLOG_PAGES and anchor == "h1" and image is images[0]
+            loading = 'loading="eager" fetchpriority="high"' if is_feature else 'loading="lazy"'
+            result.append(f'<figure class="article-figure"><img src="assets/{escape(src, quote=True)}" alt="{escape(image.get("alt", ""), quote=True)}" title="{escape(image.get("title", ""), quote=True)}" data-subject="{escape(subject, quote=True)}"{dimensions} {loading} decoding="async"><figcaption>{escape(subject)}</figcaption></figure>')
         if result: matched.add(anchor)
         return ''.join(result)
     i=0
@@ -135,7 +154,7 @@ def render_article(blocks, images, page, faq_pairs):
         else:
             tag=block.get('tag','p'); content=block.get('html','')
             if content.strip():
-                if block.get('type')=='quote':
+                if block.get('type')=='quote' or block.get('text') in QUOTE_OVERRIDES.get(page, set()):
                     output.append(f'<blockquote class="source-quote">{content}</blockquote>')
                 else:
                     align=block.get('align')
@@ -225,9 +244,12 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
         "alt":"Banner SUNWIN với hình ảnh trò chơi bài và sắc vàng kim",
     }
     feature_url=BASE+"assets/"+feature["src"]
+    feature_type="image/webp" if feature["src"].lower().endswith(".webp") else "image/svg+xml"
     feature_alt=feature.get("alt") or title
     preload='<link rel="preload" as="image" href="assets/sunwin-banner.webp" type="image/webp" fetchpriority="high">' if is_home else ''
-    breadcrumb = '' if is_home else (f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">Tải Sunwin</span></nav>' if file == "tai-sunwin.html" else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><a href="/game-bai">Game Bài SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">Tiến Lên Miền Nam</span></nav>' if file == "tien-len-mien-nam.html" else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label)}</span></nav>')
+    if file in BLOG_PAGES and article["images"] and feature.get("anchor") == "h1" and (ROOT / "assets" / feature["src"]).is_file():
+        preload = f'<link rel="preload" as="image" href="assets/{escape(feature["src"], quote=True)}" type="image/webp" fetchpriority="high">'
+    breadcrumb = '' if is_home else (f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">Tải Sunwin</span></nav>' if file == "tai-sunwin.html" else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><a href="/game-bai">Game Bài SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label.title())}</span></nav>' if file in {"tien-len-mien-nam.html", "bai-lieng.html"} else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label)}</span></nav>')
     hero = '''<section class="hero" aria-label="SUNWIN – banner giới thiệu"><div class="hero-side hero-side-left"><a class="hero-art-link" href="https://t.me/vn123apps" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/banner-left.webp" alt="SUNWIN – hình minh họa trang trí bên trái banner" title="Banner trái SUNWIN" data-subject="Hình ảnh trang trí banner" width="500" height="817"></a></div><div class="hero-main"><a class="hero-art-link" href="https://vn123.blog/setup_pkgs/h5-download/lp.html" target="_blank" rel="nofollow noopener noreferrer"><img class="hero-banner-image" src="assets/sunwin-banner.webp" alt="Banner SUNWIN với hình ảnh trò chơi bài và sắc vàng kim" title="Banner SUNWIN" data-subject="Banner giới thiệu SUNWIN" width="713" height="600" loading="eager" fetchpriority="high" decoding="async"></a><div class="hero-downloads"><a href="https://app.adjust.com/1pi158ci?redirect=https%3A%2F%2Fvn123.blog%2Fsetup_pkgs%2FVN123-release.apk" target="_blank" rel="nofollow noopener noreferrer" aria-label="Tải SUNWIN cho Android"><img src="assets/btn-android.webp" alt="Xem hướng dẫn SUNWIN cho Android" title="SUNWIN Android" data-subject="Nút hướng dẫn Android" width="534" height="116"></a><a href="https://vn123.blog/setup_pkgs/h5-download/lp.html" target="_blank" rel="nofollow noopener noreferrer" aria-label="Tải SUNWIN cho iOS"><img src="assets/btn-ios.webp" alt="Xem hướng dẫn SUNWIN cho iOS" title="SUNWIN iOS" data-subject="Nút hướng dẫn iOS" width="534" height="116"></a></div></div><div class="hero-side hero-side-right"><a class="hero-art-link" href="https://vn123.blog/setup_pkgs/h5-download/lp.html" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/banner-right.webp" alt="SUNWIN – hình minh họa hướng dẫn nhận biết thông tin" title="Banner phải SUNWIN" data-subject="Hình ảnh trang trí banner" width="965" height="1577"></a></div></section>''' if is_home else ''
     active_header = header.replace('href="'+site_path(file)+'">', 'href="'+site_path(file)+'" aria-current="page">') if file in [f for f,_ in NAV] else header
     scroll_open = '<div class="home-scroll-frame">' if is_home else ''
@@ -236,7 +258,24 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
     back_to_top = '<button class="back-to-top" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>'
     blog_article_card = ''
     if file == "huong-dan.html":
-        blog_article_card = '<section class="blog-layout" aria-label="Bài viết và bài viết gần đây"><div class="blog-list"><a class="blog-article-link" href="/tai-sunwin"><span class="blog-card-media"><img class="blog-card-image" src="assets/tai-sunwin-kiem-tra-nguon-tai.webp" alt="Tải Sunwin: xác minh nguồn tải trước khi cài đặt ứng dụng" title="Tải Sunwin: nhận biết tên miền trước khi tải tệp cài đặt" data-subject="Tải Sunwin: kiểm tra tên miền trước khi tải tệp cài đặt" width="800" height="400" loading="lazy" decoding="async"><span class="blog-card-date">02/12/2026</span></span><span class="blog-card-content"><span class="blog-label">SUNWIN</span><span class="blog-card-title">Tải Sunwin trên Android, iOS và PC: hướng dẫn và lưu ý an toàn</span><span class="blog-card-description">Nhận biết nguồn tải, lưu ý khi cài đặt và cách bảo vệ tài khoản.</span></span></a><a class="blog-article-link" href="/tien-len-mien-nam"><span class="blog-card-media"><img class="blog-card-image" src="assets/tien-len-mien-nam-thu-tu-la-bai.webp" alt="Thứ tự lá bài Tiến Lên Miền Nam từ thấp đến cao chi tiết" title="Tiến Lên Miền Nam: Thứ Tự Lá Bài Và Cách So Sánh Chi Tiết" data-subject="Thứ Tự Lá Bài Trong Tiến Lên Miền Nam Và Cách So Sánh Bài" width="800" height="400" loading="lazy" decoding="async"><span class="blog-card-date">11/12/2026</span></span><span class="blog-card-content"><span class="blog-label">Game Bài SUNWIN</span><span class="blog-card-title">Tiến Lên Miền Nam: Luật chơi và cách đánh</span><span class="blog-card-description">Tìm hiểu thứ tự lá bài, các bộ bài hợp lệ và cách đánh theo lượt.</span></span></a><nav class="blog-pagination" aria-label="Phân trang bài viết"></nav></div><aside class="recent-posts"><h2>BÀI VIẾT GẦN ĐÂY</h2><a class="recent-post" href="/tien-len-mien-nam"><img src="assets/tien-len-mien-nam-thu-tu-la-bai.webp" alt="" aria-hidden="true"><span>Tiến Lên Miền Nam: Luật chơi và cách đánh</span></a><a class="recent-post" href="/tai-sunwin"><img src="assets/tai-sunwin-kiem-tra-nguon-tai.webp" alt="" aria-hidden="true"><span>Tải Sunwin trên Android, iOS và PC</span></a><a class="recent-post" href="/game-bai"><img src="assets/game-bai-sunwin-tong-quan-cac-dong-bai.webp" alt="" aria-hidden="true"><span>Game Bài SUNWIN</span></a></aside></section>'
+        cards=[]
+        ordered_blogs=sorted((row for row in PAGES if row[0] in BLOG_PAGES),key=lambda row: UPDATED[row[0]],reverse=True)
+        for blog_file,*blog_meta in ordered_blogs:
+            blog=ARTICLE_DATA[blog_file]
+            blog_image=(blog.get("images") or [{}])[0]
+            blog_src=blog_image.get("src","sunwin-banner.webp")
+            blog_title=blog.get("title") or blog_meta[0]
+            blog_description=blog.get("description") or blog_meta[1]
+            blog_label=BLOG_PARENT_LABELS.get(blog_file,blog_meta[2])
+            blog_date="/".join(reversed(UPDATED[blog_file].split("-")))
+            cards.append(f'<a class="blog-article-link" href="{site_path(blog_file)}"><span class="blog-card-media"><img class="blog-card-image" src="assets/{escape(blog_src,quote=True)}" alt="{escape(blog_image.get("alt") or blog_title,quote=True)}" title="{escape(blog_image.get("title") or blog_title,quote=True)}" data-subject="{escape(blog_image.get("subject") or blog_title,quote=True)}" width="800" height="400" loading="lazy" decoding="async"><span class="blog-card-date">{blog_date}</span></span><span class="blog-card-content"><span class="blog-label">{escape(blog_label)}</span><span class="blog-card-title">{escape(blog_title)}</span><span class="blog-card-description">{escape(blog_description)}</span></span></a>')
+        recent=[]
+        for blog_file,*blog_meta in ordered_blogs[:10]:
+            blog=ARTICLE_DATA[blog_file]
+            blog_image=(blog.get("images") or [{}])[0]
+            blog_title=blog.get("title") or blog_meta[0]
+            recent.append(f'<a class="recent-post" href="{site_path(blog_file)}"><img src="assets/{escape(blog_image.get("src","sunwin-banner.webp"),quote=True)}" alt="{escape(blog_image.get("alt") or blog_title,quote=True)}" title="{escape(blog_image.get("title") or blog_title,quote=True)}" data-subject="{escape(blog_image.get("subject") or blog_title,quote=True)}" loading="lazy" decoding="async"><span>{escape(blog_title)}</span></a>')
+        blog_article_card = '<section class="blog-layout" aria-label="Bài viết và bài viết gần đây"><div class="blog-list">'+''.join(cards)+'<nav class="blog-pagination" aria-label="Phân trang bài viết"></nav></div><aside class="recent-posts"><h2>BÀI VIẾT GẦN ĐÂY</h2>'+''.join(recent)+'</aside></section>'
     recent_entries=[]
     for recent_file,*rest in sorted((row for row in PAGES if row[0] in BLOG_PAGES),key=lambda row: UPDATED[row[0]],reverse=True):
         recent_article=ARTICLE_DATA[recent_file]
@@ -250,13 +289,12 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
         recent_subject=recent_img.get("subject", recent_alt)
         recent_entries.append(f'<a class="latest-card" href="{site_path(recent_file)}"><span class="latest-media"><img src="assets/{escape(recent_src, quote=True)}" alt="{escape(recent_alt, quote=True)}" title="{escape(recent_title, quote=True)}" data-subject="{escape(recent_subject, quote=True)}" loading="lazy" decoding="async"><time datetime="{UPDATED[recent_file]}">{recent_date}</time></span><span class="latest-title">{escape(recent_title)}</span><span class="latest-description">{escape(recent_desc)}</span></a>')
         if len(recent_entries)==6: break
-    latest_section='' if file in {'huong-dan.html','tai-sunwin.html','tien-len-mien-nam.html'} else '<details class="latest-news" open><summary id="latest-news-title">Tin Tức Game Bài Đổi Thưởng Sunwin</summary><div class="latest-grid">'+''.join(recent_entries)+'</div></details>'
+    latest_section='' if file == 'huong-dan.html' or file in BLOG_PAGES else '<details class="latest-news" open><summary id="latest-news-title">Tin Tức Game Bài Đổi Thưởng Sunwin</summary><div class="latest-grid">'+''.join(recent_entries)+'</div></details>'
     blog_recent_sidebar=""
     if file in BLOG_PAGES:
         recent=[]
         for row in sorted((item for item in PAGES if item[0] in BLOG_PAGES),key=lambda x: UPDATED[x[0]],reverse=True):
             rf,*rmeta=row
-            if rf==file: continue
             ra=ARTICLE_DATA[rf]; ri=(ra.get("images") or [{}])[0]
             rs=ri.get("src","sunwin-banner.webp"); rt=ra.get("title") or rmeta[0]
             recent_subject=ri.get("subject") or ri.get("alt") or rt
@@ -285,7 +323,7 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
   <meta property="og:image" content="{feature_url}">
   <meta property="og:image:secure_url" content="{feature_url}">
   <meta property="og:image:alt" content="{escape(feature_alt)}">
-  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:type" content="{feature_type}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{escape(title)}">
   <meta name="twitter:description" content="{escape(description)}">
@@ -293,7 +331,7 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
   {faq_schema_tag}
   <link rel="icon" href="assets/favicon-48x48.webp" type="image/webp" sizes="48x48">
   {preload}
-  <link rel="stylesheet" href="assets/styles.css?v=20261211-seo13">
+  <link rel="stylesheet" href="assets/styles.css?v=20261217-seo16">
   <script src="assets/includes.js" defer></script>
 </head>
 <body{body_class}>
@@ -311,7 +349,10 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
 {footer}
 </body>
 </html>'''
-    html=nofollow_external(html)
+    html=clean_tracking_links(nofollow_external(html))
+    # Word sometimes wraps link text in underline tags. Keep other underlining.
+    html=re.sub(r'<a\b[^>]*>.*?</a>', lambda m: re.sub(r'</?u\b[^>]*>', '', m.group(), flags=re.I), html, flags=re.I|re.S)
+    html=re.sub(r'<u\b[^>]*>(\s*<a\b[^>]*>.*?</a>\s*)</u>', r'\1', html, flags=re.I|re.S)
     html=re.sub(r'><', '>\n<', html)
     (ROOT/file).write_text(html, encoding="utf-8")
 
@@ -328,7 +369,29 @@ body.blog-page .content-shell{width:min(94%,1600px)}
 '''
 css=css.replace('.article ul,.article ol{padding-left:1.5rem}', '.article ul,.article ol{padding-left:3rem;list-style-position:outside;margin:1rem 0 1.5rem}')
 css=css.replace('.article p{color:var(--text)}', '.article p{color:var(--text)}.article blockquote{display:block;width:100%;margin:1.35rem 0;padding:.9rem clamp(.9rem,2.5vw,1.25rem);border:1px solid #9b7040;border-left:4px solid var(--gold);border-radius:10px;background:linear-gradient(115deg,#442820f2,#2c211ff5 68%,#28201ef5);box-shadow:inset 0 1px 0 #ffd77812,0 5px 18px #d08a321c;color:#eee3d4;line-height:1.8;overflow-wrap:anywhere}.article blockquote.source-quote{font-style:normal}.article .source-indent{margin-left:var(--source-indent-left,0px);margin-right:var(--source-indent-right,0px)}.article .text-center{text-align:center}.article .text-right{text-align:right}.article .text-justify{text-align:justify}.article .faq-item{margin:.7rem 0;border:1px solid #765638;border-radius:9px;background:linear-gradient(120deg,#30221e,#241c1a);box-shadow:0 4px 15px #05040340;overflow:hidden}.article .faq-item summary{position:relative;display:block;cursor:pointer;list-style:none;padding:.85rem 3rem .85rem 1rem;color:#f3ce72;font-weight:700;line-height:1.55}.article .faq-item summary::-webkit-details-marker{display:none}.article .faq-item summary::after{content:"+";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--gold-light);font-size:1.35rem;line-height:1}.article .faq-item[open] summary{border-bottom:1px solid #60452f;background:#38271f}.article .faq-item[open] summary::after{content:"−"}.article .faq-item summary:hover{color:#ffe4a0;background:#38271f}.article .faq-answer{padding:.15rem 1rem .65rem}.article .faq-answer p{margin:.55rem 0;color:var(--text)}.article .faq-item:focus-within{outline:2px solid #e8b64470;outline-offset:2px}')
+css+='\na, a:link, a:visited, a:hover, a:focus, a:active, a *{text-decoration:none!important}\n.primary-nav a{border-bottom:0}\n'
 css=css.replace('}', '}\n')
+css += """
+/* Keep the recent-post titles readable on narrow desktop and tablet screens. */
+.blog-page-layout { grid-template-columns: minmax(0, 4fr) minmax(250px, 1fr); }
+@media (max-width: 1100px) {
+  .blog-page-layout, .blog-layout { grid-template-columns: minmax(0, 1fr); }
+  .blog-recent-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.5rem;
+    padding: 1rem 0 0;
+    border-left: 0;
+    border-top: 1px solid #d8c7b7;
+  }
+  .blog-recent-sidebar h2 { grid-column: 1 / -1; }
+  .recent-posts { padding: 1rem 0 0; border-left: 0; border-top: 1px solid #d8c7b7; }
+}
+@media (max-width: 600px) {
+  .blog-recent-sidebar { grid-template-columns: minmax(0, 1fr); }
+}
+"""
 (ROOT/"assets/styles.css").write_text(css, encoding="utf-8")
 
 js = r'''const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('#primary-nav');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open)});nav.addEventListener('click',event=>{if(event.target.closest('a')){toggle.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}})}const blogList=document.querySelector('.blog-list');if(blogList){const cards=[...blogList.querySelectorAll('.blog-article-link')],pager=blogList.querySelector('.blog-pagination'),perPage=8,pages=Math.ceil(cards.length/perPage);if(pages>1){const show=page=>{cards.forEach((card,index)=>card.hidden=!(index>=((page-1)*perPage)&&index<page*perPage));pager.replaceChildren();for(let i=1;i<=pages;i++){const button=document.createElement('button');button.type='button';button.textContent=i;if(i===page)button.setAttribute('aria-current','page');button.addEventListener('click',()=>show(i));pager.append(button)}};show(1)}else cards.forEach(card=>card.hidden=false)}document.querySelectorAll('[data-year]').forEach(node=>node.textContent=new Date().getFullYear());const topButton=document.querySelector('.back-to-top');if(topButton){const updateTopButton=()=>topButton.classList.toggle('is-visible',window.scrollY>240);window.addEventListener('scroll',updateTopButton,{passive:true});updateTopButton();topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));}'''
@@ -345,7 +408,7 @@ error_page = f'''<!doctype html>
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#d99a18">
   <link rel="icon" href="assets/favicon-48x48.webp" type="image/webp" sizes="48x48">
-  <link rel="stylesheet" href="assets/styles.css?v=20261211-seo13">
+  <link rel="stylesheet" href="assets/styles.css?v=20261217-seo16">
   <script src="assets/includes.js" defer></script>
 </head>
 <body class="error-page-body">
@@ -368,8 +431,8 @@ error_page = f'''<!doctype html>
 </html>'''
 (ROOT/"404.html").write_text(re.sub(r'><', '>\n<', error_page), encoding="utf-8")
 
-urls = [BASE if f=="index.html" else BASE+f.removesuffix('.html') for f, *_ in PAGES]
-(ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n', encoding="utf-8")
+urls = [(BASE if f=="index.html" else BASE+f.removesuffix('.html'), UPDATED[f]) for f, *_ in PAGES]
+(ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{date}</lastmod></url>\n' for u,date in urls)+'</urlset>\n', encoding="utf-8")
 (ROOT/"robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n', encoding="utf-8")
 (ROOT/"_redirects").write_text("", encoding="utf-8")
 (ROOT/"readme.md").write_text("""# SUNWIN static SEO demo\n\nA 12-page Vietnamese static site with reusable client-side header and footer includes.\n\n## Local preview\n\nBecause browsers restrict `fetch()` from `file://` pages, serve this folder over HTTP. From the project directory run `python3 -m http.server 8000`, then open `http://localhost:8000/`.\n\n## Before publishing\n\n- Replace the labeled contact placeholders with verified details.\n- Review legal, age, privacy and responsible-play copy for the intended jurisdiction.\n- Replace all clearly labeled contact placeholders with verified details.\n- Review legal, age, privacy and responsible-play copy for the intended jurisdiction.\n- The host is expected to serve the `.html` files at their extensionless URLs and handle its configured canonical redirects.\n- The site is a demo and makes no ranking or outcome guarantees.\n""", encoding="utf-8")

@@ -347,8 +347,8 @@
         "text": "APK là định dạng gói cài đặt ứng dụng trên Android. Khi tải tệp từ nguồn không rõ, bạn khó xác định nhà phát triển, nội dung bên trong hoặc liệu tệp có bị chỉnh sửa hay không. Một số tệp độc hại có thể gây rủi ro cho dữ liệu và thiết bị."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Chẳng hạn, một người trong nhóm chat gửi tệp và giới thiệu đó là “phiên bản mới”. Chỉ dựa vào tên file hoặc lời giới thiệu thì chưa đủ để xác định nguồn gốc của ứng dụng.",
         "text": "Chẳng hạn, một người trong nhóm chat gửi tệp và giới thiệu đó là “phiên bản mới”. Chỉ dựa vào tên file hoặc lời giới thiệu thì chưa đủ để xác định nguồn gốc của ứng dụng.",
         "indent": {
@@ -399,8 +399,8 @@
         "text": "Nếu phát hiện dấu hiệu bất thường, hãy đóng trang và không tiếp tục nhấn vào các nút hoặc đường link bên trong. Bạn có thể sử dụng công cụ Site Status của Google để kiểm tra xem website có bị cảnh báo về vấn đề bảo mật hay không. Bài viết của Google về công cụ kiểm tra trạng thái an toàn cung cấp thêm thông tin về công cụ này."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Nếu website không bị gắn cờ, điều đó không đồng nghĩa với việc trang hoàn toàn an toàn hoặc được SUNWIN xác nhận là chính thức. Kết quả này chỉ nên được xem là một nguồn tham khảo bổ sung.",
         "text": "Nếu website không bị gắn cờ, điều đó không đồng nghĩa với việc trang hoàn toàn an toàn hoặc được SUNWIN xác nhận là chính thức. Kết quả này chỉ nên được xem là một nguồn tham khảo bổ sung.",
         "indent": {
@@ -701,8 +701,8 @@
         "text": "Poker lại chú trọng thứ hạng tay bài và cách đưa ra quyết định trong từng vòng chơi. Một số biến thể sử dụng bài tẩy kết hợp với bài chung, nhưng không phải phiên bản nào cũng có cách chơi giống Texas Hold’em."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "<strong>Mẹo nhỏ:</strong> Khi mới làm quen với một dòng bài, bạn chỉ cần chọn đúng một trò dễ hiểu để nắm quy tắc trước. Đừng vội nhảy qua nhiều trò trong cùng một buổi vì dễ lẫn cách tính điểm và thứ tự bài.",
         "text": "Mẹo nhỏ: Khi mới làm quen với một dòng bài, bạn chỉ cần chọn đúng một trò dễ hiểu để nắm quy tắc trước. Đừng vội nhảy qua nhiều trò trong cùng một buổi vì dễ lẫn cách tính điểm và thứ tự bài.",
         "indent": {
@@ -883,8 +883,8 @@
         "text": "Nếu cần tìm hiểu thêm cách tra cứu thông tin hoặc quy tắc trên trang, bạn có thể tham khảo hướng dẫn tìm hiểu luật chơi. Tuy nhiên, quy tắc cụ thể vẫn cần được đối chiếu theo từng trò."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Lưu ý nhỏ: Cùng mang tiếng là tính điểm nhưng mỗi trò bài lại có cách cộng và so kết quả riêng. Trước khi bắt đầu, hãy dành ít phút đọc quy tắc của đúng trò đó để khỏi hiểu sai ngay từ ván đầu.",
         "text": "Lưu ý nhỏ: Cùng mang tiếng là tính điểm nhưng mỗi trò bài lại có cách cộng và so kết quả riêng. Trước khi bắt đầu, hãy dành ít phút đọc quy tắc của đúng trò đó để khỏi hiểu sai ngay từ ván đầu.",
         "indent": {
@@ -930,8 +930,8 @@
         "text": "Trước khi tham gia, hãy tự đặt giới hạn về thời gian và ngân sách. Không nên vay mượn hoặc cố gỡ khi kết quả không như ý. Đồng thời, hãy kiểm tra độ tuổi được phép tham gia và quy định pháp luật tại nơi bạn sinh sống. Bạn có thể đọc thêm thông tin về chơi có trách nhiệm và tham khảo thông tin của WHO về tác hại của cờ bạc để hiểu rõ hơn về những rủi ro liên quan."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Nhắc nhẹ: Giải trí chỉ vui khi bạn vẫn kiểm soát được thời gian và túi tiền của mình. Thấy mệt hoặc đã chạm mức giới hạn tự đặt ra thì nên dừng lại nghỉ ngơi.",
         "text": "Nhắc nhẹ: Giải trí chỉ vui khi bạn vẫn kiểm soát được thời gian và túi tiền của mình. Thấy mệt hoặc đã chạm mức giới hạn tự đặt ra thì nên dừng lại nghỉ ngơi.",
         "indent": {
@@ -1107,8 +1107,8 @@
         "text": "Kết quả mỗi lượt được hiển thị theo cơ chế riêng của trò chơi, dựa trên cách sắp xếp biểu tượng và điều kiện trả thưởng đã được quy định. Vì vậy, cách thể hiện kết quả có thể khác nhau giữa các game."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Những thông tin trong bài mang tính giới thiệu tổng quan, không thay thế luật chơi và bảng trả thưởng của từng tựa game. Nội dung cũng không khẳng định mọi trò chơi đều do cùng một đơn vị phát hành hoặc được kiểm định theo một tiêu chuẩn chung.",
         "text": "Những thông tin trong bài mang tính giới thiệu tổng quan, không thay thế luật chơi và bảng trả thưởng của từng tựa game. Nội dung cũng không khẳng định mọi trò chơi đều do cùng một đơn vị phát hành hoặc được kiểm định theo một tiêu chuẩn chung.",
         "indent": {
@@ -1395,8 +1395,8 @@
         "text": "Một biểu tượng đặc biệt xuất hiện chưa đồng nghĩa với việc tính năng thưởng được kích hoạt ngay. Với Sweet Bonanza, Scatter cần đạt số lượng theo quy định để mở vòng Free Spins."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Chức năng của Scatter hay Wild cũng có thể khác nhau giữa các game. Nếu chưa quen với cách tìm thông tin trên website, bạn có thể xem thêm <a href=\"https://sunwingame.co.com/huong-dan\">hướng dẫn sử dụng website</a>.",
         "text": "Chức năng của Scatter hay Wild cũng có thể khác nhau giữa các game. Nếu chưa quen với cách tìm thông tin trên website, bạn có thể xem thêm hướng dẫn sử dụng website.",
         "indent": {
@@ -1443,12 +1443,12 @@
       {
         "type": "paragraph",
         "tag": "p",
-        "html": "Theo <a href=\"https://www.gamblingcommission.gov.uk/for-the-public/Safer-gambling/Random-number-generators?utm_source=chatgpt.com\">tài liệu về bộ tạo số ngẫu nhiên RNG</a> của cơ quan quản lý tại Anh, RNG được sử dụng để tạo ra kết quả có tính ngẫu nhiên và khó dự đoán trước. Tài liệu này giúp người đọc hiểu thêm về nguyên lý kỹ thuật, nhưng không phải bằng chứng cho thấy SUNWIN hoặc một trò chơi cụ thể đã được cơ quan này kiểm định hay chứng nhận.",
+        "html": "Theo <a href=\"https://www.gamblingcommission.gov.uk/for-the-public/Safer-gambling/Random-number-generators\">tài liệu về bộ tạo số ngẫu nhiên RNG</a> của cơ quan quản lý tại Anh, RNG được sử dụng để tạo ra kết quả có tính ngẫu nhiên và khó dự đoán trước. Tài liệu này giúp người đọc hiểu thêm về nguyên lý kỹ thuật, nhưng không phải bằng chứng cho thấy SUNWIN hoặc một trò chơi cụ thể đã được cơ quan này kiểm định hay chứng nhận.",
         "text": "Theo tài liệu về bộ tạo số ngẫu nhiên RNG của cơ quan quản lý tại Anh, RNG được sử dụng để tạo ra kết quả có tính ngẫu nhiên và khó dự đoán trước. Tài liệu này giúp người đọc hiểu thêm về nguyên lý kỹ thuật, nhưng không phải bằng chứng cho thấy SUNWIN hoặc một trò chơi cụ thể đã được cơ quan này kiểm định hay chứng nhận."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Mỗi thể loại có cách xác định kết quả khác nhau. Nếu Nổ Hũ dựa vào tổ hợp biểu tượng và bảng trả thưởng, thì <a href=\"https://sunwingame.co.com/tai-xiu\">trò chơi Tài Xỉu</a> sử dụng kết quả xúc xắc để phân định Tài hoặc Xỉu.",
         "text": "Mỗi thể loại có cách xác định kết quả khác nhau. Nếu Nổ Hũ dựa vào tổ hợp biểu tượng và bảng trả thưởng, thì trò chơi Tài Xỉu sử dụng kết quả xúc xắc để phân định Tài hoặc Xỉu.",
         "indent": {
@@ -2109,8 +2109,8 @@
         "text": "Tài Xỉu thường xuất hiện dưới ba hình thức: bản truyền thống, biến thể online và mini game. Dạng truyền thống sử dụng ba viên xúc xắc để xác định kết quả dựa trên tổng điểm."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Các biến thể online hoặc mini game có thể khác về giao diện và cách trình bày lựa chọn. Tuy nhiên, đây là những hình thức phổ biến nói chung, không có nghĩa tất cả đều được cung cấp trên SUNWIN.",
         "text": "Các biến thể online hoặc mini game có thể khác về giao diện và cách trình bày lựa chọn. Tuy nhiên, đây là những hình thức phổ biến nói chung, không có nghĩa tất cả đều được cung cấp trên SUNWIN.",
         "indent": {
@@ -2420,8 +2420,8 @@
         "text": "Nếu cảm thấy mệt mỏi hoặc bị cuốn theo chuỗi thắng thua, bạn nên dừng lại thay vì tiếp tục đưa ra quyết định vội vàng. Có thể tham khảo thêm nguyên tắc chơi có trách nhiệm để nhận biết rủi ro và kiểm soát hành vi."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Giữ đúng giới hạn về thời gian và ngân sách đã đặt ra cũng là cách hạn chế những quyết định ngoài kế hoạch.",
         "text": "Giữ đúng giới hạn về thời gian và ngân sách đã đặt ra cũng là cách hạn chế những quyết định ngoài kế hoạch.",
         "indent": {
@@ -2910,8 +2910,8 @@
         "text": "Nhóm 3-1 có 4 cách sắp xếp vì có 4 vị trí có thể dành cho quân vị mang mặt B. Với nhóm 2-2, có 6 cách chọn 2 vị trí trong tổng số 4 vị trí để đặt quân vị mang mặt A."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Bảng trên chỉ là ví dụ toán học dựa trên giả định 4 quân vị độc lập, mỗi quân có hai mặt. Kết quả này không đại diện cho quy định hoặc cơ chế vận hành thực tế của bất kỳ sản phẩm trực tuyến nào.",
         "text": "Bảng trên chỉ là ví dụ toán học dựa trên giả định 4 quân vị độc lập, mỗi quân có hai mặt. Kết quả này không đại diện cho quy định hoặc cơ chế vận hành thực tế của bất kỳ sản phẩm trực tuyến nào.",
         "indent": {
@@ -3135,8 +3135,8 @@
         "text": "Hãy xác định trước khoản chi tiêu phù hợp và không cố gỡ khi tâm lý căng thẳng. Nếu hoạt động này ảnh hưởng đến công việc, giấc ngủ hoặc đời sống cá nhân, nên tạm dừng và tìm kiếm sự hỗ trợ khi cần."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Khi giải trí trở thành áp lực phải lấy lại những gì đã mất, cảm giác thoải mái ban đầu cũng không còn. Đặt giới hạn thời gian và ngân sách từ đầu giúp bạn chủ động hơn trong quyết định dừng lại.",
         "text": "Khi giải trí trở thành áp lực phải lấy lại những gì đã mất, cảm giác thoải mái ban đầu cũng không còn. Đặt giới hạn thời gian và ngân sách từ đầu giúp bạn chủ động hơn trong quyết định dừng lại.",
         "indent": {
@@ -3363,8 +3363,8 @@
         "text": "Theo các báo cáo tổng hợp tính đến tháng 12/2024, hệ thống có hơn 80 nhân sự trong đội ngũ vận hành và ghi nhận khoản đầu tư hạ tầng khoảng 5 triệu USD trong năm 2024. Cùng thời điểm đó, các thống kê nội bộ đề cập đến hơn 2 triệu tài khoản trải nghiệm và tỷ lệ hài lòng đạt 98,5%. Đây là những số liệu do phía nền tảng công bố, phản ánh tình hình tại thời điểm thống kê."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Khi tham khảo số liệu về quy mô của một thương hiệu trực tuyến, cần chú ý đến thời điểm ghi nhận. Các chỉ số có thể thay đổi theo từng giai đoạn, vì vậy không nên mặc định số liệu cũ vẫn phản ánh tình hình hiện tại.",
         "text": "Khi tham khảo số liệu về quy mô của một thương hiệu trực tuyến, cần chú ý đến thời điểm ghi nhận. Các chỉ số có thể thay đổi theo từng giai đoạn, vì vậy không nên mặc định số liệu cũ vẫn phản ánh tình hình hiện tại.",
         "indent": {
@@ -3440,8 +3440,8 @@
         "text": "Khi một website tự giới thiệu là cổng thông tin chính thức hoặc hiển thị biểu trưng của tổ chức kiểm định, người dùng nên kiểm tra thêm tên miền, đơn vị vận hành và phạm vi chứng nhận. Logo xuất hiện trên giao diện không phải là căn cứ đủ để xác nhận quyền hoạt động hợp pháp của website."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Giấy phép hoạt động, ủy quyền thương hiệu và chứng nhận kỹ thuật không có giá trị thay thế cho nhau. Hiểu rõ phạm vi của từng loại giấy tờ sẽ giúp người đọc tránh nhầm lẫn giữa thông tin quảng bá và căn cứ pháp lý.",
         "text": "Giấy phép hoạt động, ủy quyền thương hiệu và chứng nhận kỹ thuật không có giá trị thay thế cho nhau. Hiểu rõ phạm vi của từng loại giấy tờ sẽ giúp người đọc tránh nhầm lẫn giữa thông tin quảng bá và căn cứ pháp lý.",
         "indent": {
@@ -3517,8 +3517,8 @@
         "text": "Trò chơi trực tuyến nên được xem là một hình thức giải trí, không phải phương thức tạo thu nhập ổn định. Người chơi cần kiểm soát ngân sách và thời gian tham gia, đồng thời tuân thủ quy định về độ tuổi tại khu vực của mình. Bạn có thể tham khảo thêm các khuyến nghị tại trang Chơi Có Trách Nhiệm."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Kiểm soát thời gian và tài chính là điều cần thiết khi tham gia giải trí trực tuyến. Người chơi cũng nên xác định giới hạn của bản thân để tránh những rủi ro không đáng có.",
         "text": "Kiểm soát thời gian và tài chính là điều cần thiết khi tham gia giải trí trực tuyến. Người chơi cũng nên xác định giới hạn của bản thân để tránh những rủi ro không đáng có.",
         "indent": {
@@ -3710,8 +3710,8 @@
         "text": "Trước khi nhắn tin hoặc bình luận, hãy kiểm tra tên tài khoản và đường dẫn. Thao tác này giúp bạn hạn chế nhầm lẫn với những trang giả mạo."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "<strong>Mẹo nhỏ trước khi nhắn tin:</strong> Kiểm tra tên tài khoản và đường dẫn hiển thị trên website trước khi gửi nội dung. Chọn đúng kênh ngay từ đầu sẽ giúp bạn tránh mất thời gian và hạn chế rủi ro nhầm trang.",
         "text": "Mẹo nhỏ trước khi nhắn tin: Kiểm tra tên tài khoản và đường dẫn hiển thị trên website trước khi gửi nội dung. Chọn đúng kênh ngay từ đầu sẽ giúp bạn tránh mất thời gian và hạn chế rủi ro nhầm trang.",
         "indent": {
@@ -3775,8 +3775,8 @@
         "text": "Chẳng hạn, nếu một giao dịch chuyển tiền trên nền tảng trò chơi bên ngoài bị chậm, website không thể kiểm tra trạng thái hoặc can thiệp vì không quản lý tài khoản và dòng tiền của người dùng. Khi đó, bạn cần liên hệ đúng đơn vị cung cấp dịch vụ để được hỗ trợ."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "<strong>Lời khuyên thực tế:</strong> Trang thông tin này chỉ tiếp nhận phản hồi liên quan đến nội dung bài viết và trải nghiệm xem website. Nếu gặp sự cố về tài khoản cá nhân hoặc tiền bạc, bạn nên liên hệ trực tiếp với đơn vị cung cấp dịch vụ đó.",
         "text": "Lời khuyên thực tế: Trang thông tin này chỉ tiếp nhận phản hồi liên quan đến nội dung bài viết và trải nghiệm xem website. Nếu gặp sự cố về tài khoản cá nhân hoặc tiền bạc, bạn nên liên hệ trực tiếp với đơn vị cung cấp dịch vụ đó.",
         "indent": {
@@ -3876,8 +3876,8 @@
         "text": "Để tìm hiểu cách dữ liệu được tiếp nhận và bảo vệ trên trang, bạn có thể tham khảo thêm chính sách bảo mật. Nắm rõ các nguyên tắc này sẽ giúp bạn chủ động hơn khi chia sẻ thông tin."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "<strong>Nhắc bạn giữ an toàn:</strong> Không gửi mật khẩu, mã OTP hay thông tin tài chính qua tin nhắn trao đổi thông tin. Nếu gặp yêu cầu mập mờ hoặc hối thúc bất thường, hãy dừng lại và kiểm tra nguồn gửi trước khi tiếp tục.",
         "text": "Nhắc bạn giữ an toàn: Không gửi mật khẩu, mã OTP hay thông tin tài chính qua tin nhắn trao đổi thông tin. Nếu gặp yêu cầu mập mờ hoặc hối thúc bất thường, hãy dừng lại và kiểm tra nguồn gửi trước khi tiếp tục.",
         "indent": {
@@ -4500,8 +4500,8 @@
         "text": "Một số người cho rằng có thể dùng mẹo đặt cược để duy trì kết quả thắng hoặc lấy lại khoản đã thua. Tuy nhiên, kết quả của trò chơi ngẫu nhiên không thể được dự đoán chắc chắn. Việc tiếp tục tham gia chỉ để gỡ lại số tiền đã mất có thể khiến khoản chi vượt xa dự tính."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Quyền quyết định luôn thuộc về bạn trước khi bắt đầu mỗi ván chơi. Hiểu rõ giới hạn của bản thân sẽ giúp bạn tránh để trò chơi ảnh hưởng đến những nhu cầu thiết yếu trong cuộc sống.",
         "text": "Quyền quyết định luôn thuộc về bạn trước khi bắt đầu mỗi ván chơi. Hiểu rõ giới hạn của bản thân sẽ giúp bạn tránh để trò chơi ảnh hưởng đến những nhu cầu thiết yếu trong cuộc sống.",
         "indent": {
@@ -4619,8 +4619,8 @@
         "text": "Không vay mượn hoặc tiếp tục nạp tiền với hy vọng lấy lại khoản đã mất. Khi đã chạm đến giới hạn ngân sách, hãy dừng lại thay vì thay đổi kế hoạch trong lúc tâm lý đang bị ảnh hưởng."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Giới hạn được đặt ra khi đầu óc còn tỉnh táo thường đáng tin cậy hơn quyết định đưa ra lúc đang thắng hoặc thua. Dừng đúng thời điểm giúp bạn tránh những khoản chi ngoài dự kiến.",
         "text": "Giới hạn được đặt ra khi đầu óc còn tỉnh táo thường đáng tin cậy hơn quyết định đưa ra lúc đang thắng hoặc thua. Dừng đúng thời điểm giúp bạn tránh những khoản chi ngoài dự kiến.",
         "indent": {
@@ -4714,8 +4714,8 @@
         "text": "Nếu muốn tìm hiểu thêm về thông tin thương hiệu và phạm vi nội dung của website, bạn có thể tham khảo trang Giới thiệu SUNWIN."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Tìm đến người thân hoặc chuyên gia khi nhận thấy mình không còn kiểm soát tốt hành vi là một lựa chọn cần thiết. Chia sẻ sớm có thể giúp bạn nhận được sự hỗ trợ phù hợp thay vì tự giải quyết mọi việc.",
         "text": "Tìm đến người thân hoặc chuyên gia khi nhận thấy mình không còn kiểm soát tốt hành vi là một lựa chọn cần thiết. Chia sẻ sớm có thể giúp bạn nhận được sự hỗ trợ phù hợp thay vì tự giải quyết mọi việc.",
         "indent": {
@@ -4965,8 +4965,8 @@
         }
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Trước khi truy cập, hãy kiểm tra kỹ tên miền và kết nối mạng. Không cài đặt phần mềm hoặc cung cấp thông tin cá nhân trên những trang có dấu hiệu giả mạo.",
         "text": "Trước khi truy cập, hãy kiểm tra kỹ tên miền và kết nối mạng. Không cài đặt phần mềm hoặc cung cấp thông tin cá nhân trên những trang có dấu hiệu giả mạo.",
         "indent": {
@@ -5102,8 +5102,8 @@
         "text": "SUNWIN không mặc nhiên kiểm soát toàn bộ hoạt động của các nền tảng đó. Khi chuyển sang trang khác, bạn nên kiểm tra tên miền, đơn vị quản lý và các chính sách được công bố trước khi tiếp tục sử dụng."
       },
       {
-        "type": "quote",
-        "tag": "blockquote",
+        "type": "paragraph",
+        "tag": "p",
         "html": "Không cung cấp mật khẩu, mã xác minh hoặc thông tin nhạy cảm trên trang bên ngoài nếu chưa xác định rõ nguồn truy cập và mục đích sử dụng.",
         "text": "Không cung cấp mật khẩu, mã xác minh hoặc thông tin nhạy cảm trên trang bên ngoài nếu chưa xác định rõ nguồn truy cập và mục đích sử dụng.",
         "indent": {
@@ -5714,7 +5714,7 @@
       {
         "type": "paragraph",
         "tag": "p",
-        "html": "Người chơi lần lượt đánh bài để chặn tổ hợp của người trước hoặc mở lượt mới khi vòng cũ kết thúc. Bạn có thể tham khảo thêm <a href=\"https://www.pagat.com/climbing/thirteen.html?utm_source=chatgpt.com\">luật chơi Tiến Lên</a> để tìm hiểu cách chia bài, thứ tự đánh và các tổ hợp thường gặp.",
+        "html": "Người chơi lần lượt đánh bài để chặn tổ hợp của người trước hoặc mở lượt mới khi vòng cũ kết thúc. Bạn có thể tham khảo thêm <a href=\"https://www.pagat.com/climbing/thirteen.html\">luật chơi Tiến Lên</a> để tìm hiểu cách chia bài, thứ tự đánh và các tổ hợp thường gặp.",
         "text": "Người chơi lần lượt đánh bài để chặn tổ hợp của người trước hoặc mở lượt mới khi vòng cũ kết thúc. Bạn có thể tham khảo thêm luật chơi Tiến Lên để tìm hiểu cách chia bài, thứ tự đánh và các tổ hợp thường gặp."
       },
       {
@@ -5829,7 +5829,7 @@
       {
         "type": "paragraph",
         "tag": "p",
-        "html": "Cách xếp chất có thể khác giữa các biến thể. Bạn có thể xem thêm <a href=\"https://sunwingame.co.com/huong-dan/?utm_source=chatgpt.com\">hướng dẫn tra cứu quy tắc</a> để đối chiếu cách áp dụng trong từng phiên bản.",
+        "html": "Cách xếp chất có thể khác giữa các biến thể. Bạn có thể xem thêm <a href=\"https://sunwingame.co.com/huong-dan/\">hướng dẫn tra cứu quy tắc</a> để đối chiếu cách áp dụng trong từng phiên bản.",
         "text": "Cách xếp chất có thể khác giữa các biến thể. Bạn có thể xem thêm hướng dẫn tra cứu quy tắc để đối chiếu cách áp dụng trong từng phiên bản."
       },
       {
@@ -6061,7 +6061,7 @@
       {
         "type": "paragraph",
         "tag": "p",
-        "html": "Cách tính phạt tùy theo thể lệ. Khi tham gia hình thức giải trí có yếu tố may rủi, bạn nên giới hạn thời gian và khoản chi tiêu. Có thể xem thêm nguyên tắc <a href=\"https://sunwingame.co.com/choi-co-trach-nhiem/?utm_source=chatgpt.com\">chơi có trách nhiệm</a> và <a href=\"https://www.who.int/news-room/fact-sheets/detail/gambling?utm_source=chatgpt.com\">tài liệu của WHO về rủi ro cờ bạc</a> để hiểu rõ hơn những rủi ro liên quan.",
+        "html": "Cách tính phạt tùy theo thể lệ. Khi tham gia hình thức giải trí có yếu tố may rủi, bạn nên giới hạn thời gian và khoản chi tiêu. Có thể xem thêm nguyên tắc <a href=\"https://sunwingame.co.com/choi-co-trach-nhiem/\">chơi có trách nhiệm</a> và <a href=\"https://www.who.int/news-room/fact-sheets/detail/gambling\">tài liệu của WHO về rủi ro cờ bạc</a> để hiểu rõ hơn những rủi ro liên quan.",
         "text": "Cách tính phạt tùy theo thể lệ. Khi tham gia hình thức giải trí có yếu tố may rủi, bạn nên giới hạn thời gian và khoản chi tiêu. Có thể xem thêm nguyên tắc chơi có trách nhiệm và tài liệu của WHO về rủi ro cờ bạc để hiểu rõ hơn những rủi ro liên quan."
       },
       {
@@ -6165,6 +6165,601 @@
         "tag": "p",
         "html": "Nếu xem trò chơi như một hình thức giải trí, bạn nên giới hạn thời gian và ngân sách, đồng thời tuân thủ quy định pháp luật và độ tuổi tại nơi sinh sống.",
         "text": "Nếu xem trò chơi như một hình thức giải trí, bạn nên giới hạn thời gian và ngân sách, đồng thời tuân thủ quy định pháp luật và độ tuổi tại nơi sinh sống."
+      }
+    ]
+  },
+  "bai-lieng.html": {
+    "source": "bai-lieng.docx",
+    "page": "bai-lieng.html",
+    "title": "Bài Liêng: Hiểu Luật, Nhận Biết Bộ Mạnh Và Cách Tính Điểm",
+    "description": "Tìm hiểu luật Bài Liêng, cách nhận biết Sáp, Liêng, Ảnh, Điểm và so sánh các bộ bài. Xem ví dụ tính điểm dễ hiểu, đối chiếu quy tắc từng phiên bản cụ thể!",
+    "images": [
+      {
+        "caption": "图片 1：Bài Liêng 四种牌型识别",
+        "anchor": "h1",
+        "subject": "Bài Liêng: Nhận Diện Bốn Nhóm Bài Qua Các Tổ Hợp Bài Mẫu",
+        "title": "Bài Liêng: Nhận Diện Sáp, Liêng, Ảnh Và Điểm Trong Từng Ván",
+        "alt": "Bốn nhóm bài Bài Liêng gồm Sáp, Liêng, Ảnh và Điểm cơ bản",
+        "src": "bai-lieng-bon-nhom-bai.webp"
+      },
+      {
+        "caption": "图片 2：Bài Liêng 计分示例",
+        "anchor": "Các Bộ Bài Trong Liêng Và Thứ Tự Xếp Hạng",
+        "subject": "Bài Liêng: Hướng Dẫn Tính Điểm Từ Ba Lá Bài Tây Chi Tiết",
+        "title": "Bài Liêng: Cách Tính Điểm Ba Lá Bài Chi Tiết Và Dễ Hiểu",
+        "alt": "Cách tính điểm Bài Liêng qua ví dụ tổng ba lá bài cụ thể",
+        "src": "bai-lieng-cach-tinh-diem.webp"
+      },
+      {
+        "caption": "图片 3：Bài Liêng 发牌与比较流程",
+        "anchor": "Tra Cứu Luật Bài Liêng Trên SUNWIN Và Chơi Có Trách Nhiệm",
+        "subject": "Bài Liêng: Minh Họa Trình Tự Chia Bài Và So Sánh Kết Quả",
+        "title": "Bài Liêng: Trình Tự Một Ván Và Cách So Bài Theo Luật Chơi",
+        "alt": "Minh họa trình tự chia bài và so bài trong một ván Liêng",
+        "src": "bai-lieng-trinh-tu-so-bai.webp"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "tag": "h1",
+        "html": "Bài Liêng: Luật Chơi, Thứ Tự Bộ Bài Và Cách So Điểm Chuẩn Xác",
+        "text": "Bài Liêng: Luật Chơi, Thứ Tự Bộ Bài Và Cách So Điểm Chuẩn Xác"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Khi lướt xem danh mục <a href=\"https://sunwingame.co.com/game-bai\"><u><strong>Game Bài SUNWIN</strong></u></a>, nhiều người bắt gặp tên Bài Liêng nhưng chưa rõ cách chơi. Họ thường muốn biết mỗi người được chia bao nhiêu lá, các bộ bài được xếp hạng ra sao và kết quả thắng thua được xác định thế nào.",
+        "text": "Khi lướt xem danh mục Game Bài SUNWIN, nhiều người bắt gặp tên Bài Liêng nhưng chưa rõ cách chơi. Họ thường muốn biết mỗi người được chia bao nhiêu lá, các bộ bài được xếp hạng ra sao và kết quả thắng thua được xác định thế nào."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Bài viết này giải thích gọn gàng cách chơi, thứ tự bộ bài và cách tính điểm của Bài Liêng. Nhờ vậy, bạn nắm rõ nền tảng trước khi xem luật của từng phiên bản cụ thể.",
+        "text": "Bài viết này giải thích gọn gàng cách chơi, thứ tự bộ bài và cách tính điểm của Bài Liêng. Nhờ vậy, bạn nắm rõ nền tảng trước khi xem luật của từng phiên bản cụ thể."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Bài Liêng Là Gì? Bản Chất Và Đặc Điểm Cơ Bản",
+        "text": "Bài Liêng Là Gì? Bản Chất Và Đặc Điểm Cơ Bản"
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Khái Niệm Và Cách Nhận Diện Bài Liêng",
+        "text": "Khái Niệm Và Cách Nhận Diện Bài Liêng"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Mỗi người được chia ba lá bài, sau đó xác định độ mạnh dựa trên tổ hợp của cả ba lá. Liêng có cách phân loại và so sánh bài riêng, không nên áp dụng cách hiểu về thứ hạng bài của <strong>Xì Tố</strong>vào trò chơi này.",
+        "text": "Mỗi người được chia ba lá bài, sau đó xác định độ mạnh dựa trên tổ hợp của cả ba lá. Liêng có cách phân loại và so sánh bài riêng, không nên áp dụng cách hiểu về thứ hạng bài của Xì Tốvào trò chơi này."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu muốn tìm hiểu thêm về các trò bài truyền thống tại Việt Nam, bạn có thể tham khảo <a href=\"https://www.pagat.com/national/vietnam.html\"><u>Pagat - Vietnamese Card Games</u></a>. Đây là nguồn thông tin tổng quan, không phải tài liệu quy định luật chơi Liêng trên SUNWIN.",
+        "text": "Nếu muốn tìm hiểu thêm về các trò bài truyền thống tại Việt Nam, bạn có thể tham khảo Pagat - Vietnamese Card Games. Đây là nguồn thông tin tổng quan, không phải tài liệu quy định luật chơi Liêng trên SUNWIN."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Mục Tiêu Và Cơ Chế Cơ Bản",
+        "text": "Mục Tiêu Và Cơ Chế Cơ Bản"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Mục tiêu là có bộ bài xếp hạng cao hơn đối thủ khi ván đấu kết thúc, hoặc giành phần thắng khi những người chơi khác đã úp bài. Ngoài việc so bài, người chơi còn phải cân nhắc theo cược hay dừng lại.",
+        "text": "Mục tiêu là có bộ bài xếp hạng cao hơn đối thủ khi ván đấu kết thúc, hoặc giành phần thắng khi những người chơi khác đã úp bài. Ngoài việc so bài, người chơi còn phải cân nhắc theo cược hay dừng lại."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Mỗi ván thường diễn ra nhanh, vì vậy việc nhận diện đúng bộ bài ngay từ đầu khá quan trọng. Khi hiểu rõ thứ hạng bài mình đang có, bạn sẽ dễ cân nhắc hơn trước mỗi lượt.",
+        "text": "Mỗi ván thường diễn ra nhanh, vì vậy việc nhận diện đúng bộ bài ngay từ đầu khá quan trọng. Khi hiểu rõ thứ hạng bài mình đang có, bạn sẽ dễ cân nhắc hơn trước mỗi lượt."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Trình Tự Một Ván Bài Liêng Diễn Ra Như Thế Nào?",
+        "text": "Trình Tự Một Ván Bài Liêng Diễn Ra Như Thế Nào?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Chuẩn Bị Và Chia Bài",
+        "text": "Chuẩn Bị Và Chia Bài"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Trước khi bắt đầu, người chơi cần biết số người tham gia và mức cược cơ sở theo quy định của phiên bản. Mỗi người được chia ba lá bài úp để tự xem bài mà không để lộ cho người khác.",
+        "text": "Trước khi bắt đầu, người chơi cần biết số người tham gia và mức cược cơ sở theo quy định của phiên bản. Mỗi người được chia ba lá bài úp để tự xem bài mà không để lộ cho người khác."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Khi xem bài, cần chú ý giá trị từng lá và xem ba lá có tạo thành bộ đặc biệt hay không. Nhận diện đúng ngay từ đầu sẽ giúp tránh nhầm bài Điểm với các nhóm bài còn lại.",
+        "text": "Khi xem bài, cần chú ý giá trị từng lá và xem ba lá có tạo thành bộ đặc biệt hay không. Nhận diện đúng ngay từ đầu sẽ giúp tránh nhầm bài Điểm với các nhóm bài còn lại.",
+        "indent": {
+          "left": 48.0,
+          "right": 40.0
+        }
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Các Lựa Chọn Khi Đến Lượt",
+        "text": "Các Lựa Chọn Khi Đến Lượt"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Đến lượt, người chơi có thể theo cược, tố thêm hoặc úp bài. Một số phiên bản còn hỗ trợ tất tay, tức đặt toàn bộ phần cược còn lại.",
+        "text": "Đến lượt, người chơi có thể theo cược, tố thêm hoặc úp bài. Một số phiên bản còn hỗ trợ tất tay, tức đặt toàn bộ phần cược còn lại."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu muốn tìm hiểu cách đọc các quy tắc chung, bạn có thể xem mục <a href=\"https://sunwingame.co.com/huong-dan\"><u><strong>hướng dẫn luật chơi</strong></u></a>. Các thao tác này là cơ sở để theo dõi diễn biến của một ván Liêng.",
+        "text": "Nếu muốn tìm hiểu cách đọc các quy tắc chung, bạn có thể xem mục hướng dẫn luật chơi. Các thao tác này là cơ sở để theo dõi diễn biến của một ván Liêng."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Kết Thúc Ván Và Xác Định Người Thắng",
+        "text": "Kết Thúc Ván Và Xác Định Người Thắng"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu những người chơi khác đều úp bài, người còn lại thường được xử thắng mà không cần lật bài. Nếu còn từ hai người chơi trở lên sau các lượt cược, họ sẽ so bài theo quy định của trò chơi để xác định kết quả.",
+        "text": "Nếu những người chơi khác đều úp bài, người còn lại thường được xử thắng mà không cần lật bài. Nếu còn từ hai người chơi trở lên sau các lượt cược, họ sẽ so bài theo quy định của trò chơi để xác định kết quả."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Trường hợp hòa hoặc phát sinh tình huống đặc biệt được giải quyết theo luật của trò chơi. Người chơi nên kiểm tra hướng dẫn cụ thể để biết cách phân định.",
+        "text": "Trường hợp hòa hoặc phát sinh tình huống đặc biệt được giải quyết theo luật của trò chơi. Người chơi nên kiểm tra hướng dẫn cụ thể để biết cách phân định."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Các Bộ Bài Trong Liêng Và Thứ Tự Xếp Hạng",
+        "text": "Các Bộ Bài Trong Liêng Và Thứ Tự Xếp Hạng"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Theo cách phân loại phổ biến, <strong>các bộ bài Liêng</strong> thường được xếp thành bốn nhóm chính: Sáp, Liêng, Ảnh và Điểm. Bảng dưới đây giúp bạn nhận diện từng nhóm và nắm thứ hạng cơ bản.",
+        "text": "Theo cách phân loại phổ biến, các bộ bài Liêng thường được xếp thành bốn nhóm chính: Sáp, Liêng, Ảnh và Điểm. Bảng dưới đây giúp bạn nhận diện từng nhóm và nắm thứ hạng cơ bản."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            [
+              {
+                "html": "<strong>Nhóm bài</strong>",
+                "text": "Nhóm bài"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Cách nhận diện phổ biến</strong>",
+                "text": "Cách nhận diện phổ biến"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Thứ hạng tham khảo</strong>",
+                "text": "Thứ hạng tham khảo"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Lưu ý theo phiên bản</strong>",
+                "text": "Lưu ý theo phiên bản"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Sáp",
+                "text": "Sáp"
+              }
+            ],
+            [
+              {
+                "html": "Ba lá cùng giá trị, ví dụ 7-7-7 hoặc A-A-A",
+                "text": "Ba lá cùng giá trị, ví dụ 7-7-7 hoặc A-A-A"
+              }
+            ],
+            [
+              {
+                "html": "Cao nhất",
+                "text": "Cao nhất"
+              }
+            ],
+            [
+              {
+                "html": "Thứ tự lớn nhỏ giữa các bộ Sáp cần theo luật phiên bản",
+                "text": "Thứ tự lớn nhỏ giữa các bộ Sáp cần theo luật phiên bản"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Liêng",
+                "text": "Liêng"
+              }
+            ],
+            [
+              {
+                "html": "Ba lá có giá trị liên tiếp nhau",
+                "text": "Ba lá có giá trị liên tiếp nhau"
+              }
+            ],
+            [
+              {
+                "html": "Đứng sau Sáp",
+                "text": "Đứng sau Sáp"
+              }
+            ],
+            [
+              {
+                "html": "Cách tính dây A-2-3 hoặc Q-K-A tùy quy định",
+                "text": "Cách tính dây A-2-3 hoặc Q-K-A tùy quy định"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Ảnh",
+                "text": "Ảnh"
+              }
+            ],
+            [
+              {
+                "html": "Ba lá thuộc nhóm J, Q, K nhưng không tạo thành dây Liêng",
+                "text": "Ba lá thuộc nhóm J, Q, K nhưng không tạo thành dây Liêng"
+              }
+            ],
+            [
+              {
+                "html": "Đứng sau Liêng",
+                "text": "Đứng sau Liêng"
+              }
+            ],
+            [
+              {
+                "html": "Ví dụ J-J-K hoặc J-Q-Q",
+                "text": "Ví dụ J-J-K hoặc J-Q-Q"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Điểm",
+                "text": "Điểm"
+              }
+            ],
+            [
+              {
+                "html": "Không tạo bộ đặc biệt, lấy chữ số hàng đơn vị của tổng ba lá",
+                "text": "Không tạo bộ đặc biệt, lấy chữ số hàng đơn vị của tổng ba lá"
+              }
+            ],
+            [
+              {
+                "html": "Thấp nhất",
+                "text": "Thấp nhất"
+              }
+            ],
+            [
+              {
+                "html": "Điểm được tính từ 0 đến 9",
+                "text": "Điểm được tính từ 0 đến 9"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Sáp Và Liêng – Hai Nhóm Bài Có Thứ Hạng Cao",
+        "text": "Sáp Và Liêng – Hai Nhóm Bài Có Thứ Hạng Cao"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Sáp gồm ba lá có cùng giá trị, chẳng hạn 5-5-5 hoặc Q-Q-Q. Trong cách xếp hạng phổ biến, đây là nhóm bài cao nhất, nhưng thứ tự giữa các bộ Sáp vẫn cần đối chiếu với luật của phiên bản.",
+        "text": "Sáp gồm ba lá có cùng giá trị, chẳng hạn 5-5-5 hoặc Q-Q-Q. Trong cách xếp hạng phổ biến, đây là nhóm bài cao nhất, nhưng thứ tự giữa các bộ Sáp vẫn cần đối chiếu với luật của phiên bản."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Liêng gồm ba lá có giá trị liên tiếp, chẳng hạn 4-5-6 hoặc 8-9-10. Riêng các dây có quân A như A-2-3 và Q-K-A cần được xét theo luật của từng phiên bản.",
+        "text": "Liêng gồm ba lá có giá trị liên tiếp, chẳng hạn 4-5-6 hoặc 8-9-10. Riêng các dây có quân A như A-2-3 và Q-K-A cần được xét theo luật của từng phiên bản."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Ảnh Và Điểm – Cách Nhận Diện Hai Nhóm Còn Lại",
+        "text": "Ảnh Và Điểm – Cách Nhận Diện Hai Nhóm Còn Lại"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Ảnh gồm ba lá thuộc nhóm J, Q, K nhưng không tạo thành dây liên tiếp, chẳng hạn J-J-K hoặc J-Q-Q. Nếu cả ba lá có cùng giá trị, đó là Sáp chứ không phải Ảnh.",
+        "text": "Ảnh gồm ba lá thuộc nhóm J, Q, K nhưng không tạo thành dây liên tiếp, chẳng hạn J-J-K hoặc J-Q-Q. Nếu cả ba lá có cùng giá trị, đó là Sáp chứ không phải Ảnh."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu không thuộc nhóm Sáp, Liêng hay Ảnh, bộ bài được xét theo Điểm. Kết quả dựa trên chữ số hàng đơn vị của tổng giá trị ba lá.",
+        "text": "Nếu không thuộc nhóm Sáp, Liêng hay Ảnh, bộ bài được xét theo Điểm. Kết quả dựa trên chữ số hàng đơn vị của tổng giá trị ba lá."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Chỉ cần phân biệt rõ bốn nhóm bài này, bạn sẽ tránh được nhầm lẫn khi xác định thứ hạng của một bộ bài.",
+        "text": "Chỉ cần phân biệt rõ bốn nhóm bài này, bạn sẽ tránh được nhầm lẫn khi xác định thứ hạng của một bộ bài."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Cách Tính Điểm Bài Liêng Và Quy Tắc So Bài",
+        "text": "Cách Tính Điểm Bài Liêng Và Quy Tắc So Bài"
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Cách Tính Điểm Ba Lá Bài",
+        "text": "Cách Tính Điểm Ba Lá Bài"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Các lá từ 2 đến 9 thường được tính theo số ghi trên lá. Quân A tính 1 điểm, còn 10, J, Q, K thường được tính là 0 điểm khi xét bài Điểm.",
+        "text": "Các lá từ 2 đến 9 thường được tính theo số ghi trên lá. Quân A tính 1 điểm, còn 10, J, Q, K thường được tính là 0 điểm khi xét bài Điểm."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Cộng giá trị ba lá rồi lấy chữ số hàng đơn vị làm điểm cuối cùng. Chẳng hạn, 4 + 7 + 8 = 19, bộ bài được tính là 9 điểm.",
+        "text": "Cộng giá trị ba lá rồi lấy chữ số hàng đơn vị làm điểm cuối cùng. Chẳng hạn, 4 + 7 + 8 = 19, bộ bài được tính là 9 điểm."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Cách So Sánh Hai Bộ Bài Cùng Loại",
+        "text": "Cách So Sánh Hai Bộ Bài Cùng Loại"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Khi hai bên có cùng nhóm bài, cần so sánh theo quy tắc dành riêng cho nhóm đó. Với Liêng, thứ tự các dây và cách xử lý quân A có thể khác giữa các phiên bản.",
+        "text": "Khi hai bên có cùng nhóm bài, cần so sánh theo quy tắc dành riêng cho nhóm đó. Với Liêng, thứ tự các dây và cách xử lý quân A có thể khác giữa các phiên bản."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Với nhóm bài Điểm, 9 điểm là mức cao nhất, tiếp theo là 8 điểm và giảm dần đến 0. Cách tính này không áp dụng cho Sáp, Liêng hay Ảnh.",
+        "text": "Với nhóm bài Điểm, 9 điểm là mức cao nhất, tiếp theo là 8 điểm và giảm dần đến 0. Cách tính này không áp dụng cho Sáp, Liêng hay Ảnh."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Cách Xử Lý Khi Hai Người Bằng Điểm",
+        "text": "Cách Xử Lý Khi Hai Người Bằng Điểm"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu hai bên cùng điểm lẻ hoặc có bộ bài ngang hạng, kết quả sẽ phụ thuộc vào quy tắc phân định của trò chơi. Vì vậy, hãy kiểm tra hướng dẫn cụ thể thay vì tự suy đoán cách xử lý.",
+        "text": "Nếu hai bên cùng điểm lẻ hoặc có bộ bài ngang hạng, kết quả sẽ phụ thuộc vào quy tắc phân định của trò chơi. Vì vậy, hãy kiểm tra hướng dẫn cụ thể thay vì tự suy đoán cách xử lý."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Ví Dụ So Bài Liêng Và Những Nhầm Lẫn Thường Gặp",
+        "text": "Ví Dụ So Bài Liêng Và Những Nhầm Lẫn Thường Gặp"
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Ví Dụ So Sánh Các Bộ Bài",
+        "text": "Ví Dụ So Sánh Các Bộ Bài"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Giả sử một người có 5-6-7 tạo thành Liêng, còn người kia có 9 điểm từ ba lá rời. Theo thứ tự phổ biến, Liêng được xếp trên bài Điểm nên có thứ hạng cao hơn.",
+        "text": "Giả sử một người có 5-6-7 tạo thành Liêng, còn người kia có 9 điểm từ ba lá rời. Theo thứ tự phổ biến, Liêng được xếp trên bài Điểm nên có thứ hạng cao hơn."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu một bên có 9 điểm, bên còn lại có 7 điểm thì bộ 9 điểm cao hơn. Trường hợp cả hai cùng 8 điểm cần xét theo luật phân định của trò chơi.",
+        "text": "Nếu một bên có 9 điểm, bên còn lại có 7 điểm thì bộ 9 điểm cao hơn. Trường hợp cả hai cùng 8 điểm cần xét theo luật phân định của trò chơi."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Một nhầm lẫn thường gặp là cho rằng 9 điểm lẻ luôn mạnh hơn các tổ hợp khác. Thực tế, người chơi cần xét nhóm bài trước rồi mới so điểm, bởi Liêng thường có thứ hạng cao hơn bài Điểm.",
+        "text": "Một nhầm lẫn thường gặp là cho rằng 9 điểm lẻ luôn mạnh hơn các tổ hợp khác. Thực tế, người chơi cần xét nhóm bài trước rồi mới so điểm, bởi Liêng thường có thứ hạng cao hơn bài Điểm.",
+        "indent": {
+          "left": 40.0,
+          "right": 40.0
+        }
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Những Sai Lầm Khi Nhận Diện Và So Bài",
+        "text": "Những Sai Lầm Khi Nhận Diện Và So Bài"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Một lỗi thường gặp là cộng ba lá được 18 rồi tính thành 18 điểm, thay vì lấy chữ số 8 ở hàng đơn vị. Người mới cũng dễ cho rằng cứ có J, Q, K là mạnh hơn mọi bộ bài Điểm, dù ba lá chưa chắc tạo thành nhóm đặc biệt.",
+        "text": "Một lỗi thường gặp là cộng ba lá được 18 rồi tính thành 18 điểm, thay vì lấy chữ số 8 ở hàng đơn vị. Người mới cũng dễ cho rằng cứ có J, Q, K là mạnh hơn mọi bộ bài Điểm, dù ba lá chưa chắc tạo thành nhóm đặc biệt."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Riêng các trường hợp có quân A trong dây Liêng cần được chú ý, vì cách xếp hạng có thể thay đổi theo luật của trò chơi.",
+        "text": "Riêng các trường hợp có quân A trong dây Liêng cần được chú ý, vì cách xếp hạng có thể thay đổi theo luật của trò chơi."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Tra Cứu Luật Bài Liêng Trên SUNWIN Và Chơi Có Trách Nhiệm",
+        "text": "Tra Cứu Luật Bài Liêng Trên SUNWIN Và Chơi Có Trách Nhiệm"
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Kiểm Tra Quy Tắc Của Phiên Bản Đang Tìm Hiểu",
+        "text": "Kiểm Tra Quy Tắc Của Phiên Bản Đang Tìm Hiểu"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Mỗi phiên bản có thể quy định khác nhau về cách tính điểm, thứ tự ưu tiên và xử lý hòa. Vì vậy, hãy đọc phần luật đi kèm trước khi bắt đầu.",
+        "text": "Mỗi phiên bản có thể quy định khác nhau về cách tính điểm, thứ tự ưu tiên và xử lý hòa. Vì vậy, hãy đọc phần luật đi kèm trước khi bắt đầu."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Đặc biệt, cần chú ý các trường hợp có quân A hoặc hai bộ bài ngang điểm, vì đây là những tình huống có thể ảnh hưởng đến kết quả so bài.",
+        "text": "Đặc biệt, cần chú ý các trường hợp có quân A hoặc hai bộ bài ngang điểm, vì đây là những tình huống có thể ảnh hưởng đến kết quả so bài."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Tìm Hiểu Thông Tin Game Bài Tại SUNWIN",
+        "text": "Tìm Hiểu Thông Tin Game Bài Tại SUNWIN"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Website SUNWIN có mục riêng giới thiệu về thương hiệu và cấu trúc nội dung. Bạn có thể xem thêm <a href=\"https://sunwingame.co.com/gioi-thieu\"><u><strong>thông tin giới thiệu</strong></u></a> để hiểu rõ hơn về website.",
+        "text": "Website SUNWIN có mục riêng giới thiệu về thương hiệu và cấu trúc nội dung. Bạn có thể xem thêm thông tin giới thiệu để hiểu rõ hơn về website."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Tuy nhiên, thông tin về thương hiệu không thay thế cho luật của từng trò chơi. Khi tìm hiểu Bài Liêng, bạn vẫn cần xem quy tắc cụ thể của phiên bản đang chơi.",
+        "text": "Tuy nhiên, thông tin về thương hiệu không thay thế cho luật của từng trò chơi. Khi tìm hiểu Bài Liêng, bạn vẫn cần xem quy tắc cụ thể của phiên bản đang chơi."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Nguyên Tắc Chơi Có Trách Nhiệm",
+        "text": "Nguyên Tắc Chơi Có Trách Nhiệm"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Kết quả mỗi ván bài có yếu tố ngẫu nhiên, không có phương pháp nào bảo đảm thắng tuyệt đối. Người chơi nên xác định trước giới hạn về thời gian và ngân sách, đồng thời dừng lại khi chạm đến giới hạn đã đặt.",
+        "text": "Kết quả mỗi ván bài có yếu tố ngẫu nhiên, không có phương pháp nào bảo đảm thắng tuyệt đối. Người chơi nên xác định trước giới hạn về thời gian và ngân sách, đồng thời dừng lại khi chạm đến giới hạn đã đặt."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Hãy tuân thủ quy định pháp luật và độ tuổi được phép tại nơi bạn sinh sống. Bạn có thể xem thêm mục <a href=\"https://sunwingame.co.com/choi-co-trach-nhiem\"><u><strong>Chơi Có Trách Nhiệm</strong></u></a> và tài liệu <a href=\"https://www.who.int/news-room/fact-sheets/detail/gambling\"><u>WHO</u></a> để tìm hiểu các rủi ro liên quan đến cờ bạc.",
+        "text": "Hãy tuân thủ quy định pháp luật và độ tuổi được phép tại nơi bạn sinh sống. Bạn có thể xem thêm mục Chơi Có Trách Nhiệm và tài liệu WHO để tìm hiểu các rủi ro liên quan đến cờ bạc.",
+        "indent": {
+          "left": 40.0,
+          "right": 40.0
+        }
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Câu Hỏi Thường Gặp Về Bài Liêng",
+        "text": "Câu Hỏi Thường Gặp Về Bài Liêng"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Bài Liêng có bao nhiêu lá bài cho mỗi người?</strong>",
+        "text": "Bài Liêng có bao nhiêu lá bài cho mỗi người?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Thông thường, mỗi người được chia ba lá úp từ bộ bài tây 52 lá. Người chơi tự xem bài của mình trước khi quyết định hành động.",
+        "text": "Thông thường, mỗi người được chia ba lá úp từ bộ bài tây 52 lá. Người chơi tự xem bài của mình trước khi quyết định hành động."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Thứ tự các bộ bài trong Bài Liêng thường được xếp như thế nào?</strong>",
+        "text": "Thứ tự các bộ bài trong Bài Liêng thường được xếp như thế nào?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Theo quy ước phổ biến, thứ tự giảm dần thường đi từ Sáp, tới Liêng, rồi đến Ảnh và cuối cùng là Điểm lẻ. Nếu đã tạo thành bộ đặc biệt thì sẽ xét theo nhóm bài trước thay vì cộng điểm lẻ.",
+        "text": "Theo quy ước phổ biến, thứ tự giảm dần thường đi từ Sáp, tới Liêng, rồi đến Ảnh và cuối cùng là Điểm lẻ. Nếu đã tạo thành bộ đặc biệt thì sẽ xét theo nhóm bài trước thay vì cộng điểm lẻ."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Cách tính điểm Bài Liêng khi không có bộ đặc biệt ra sao?</strong>",
+        "text": "Cách tính điểm Bài Liêng khi không có bộ đặc biệt ra sao?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Cộng giá trị ba lá rồi lấy chữ số hàng đơn vị. Theo cách tính phổ biến, A tính 1 điểm, còn 10, J, Q, K tính 0 điểm. Chẳng hạn, 4 + 7 + 8 = 19, tức 9 điểm.",
+        "text": "Cộng giá trị ba lá rồi lấy chữ số hàng đơn vị. Theo cách tính phổ biến, A tính 1 điểm, còn 10, J, Q, K tính 0 điểm. Chẳng hạn, 4 + 7 + 8 = 19, tức 9 điểm."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Hai người cùng bộ bài hoặc bằng điểm thì so sánh thế nào?</strong>",
+        "text": "Hai người cùng bộ bài hoặc bằng điểm thì so sánh thế nào?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Khi hai bên có cùng nhóm bài hoặc cùng điểm, cần căn cứ vào quy tắc so sánh và xử lý hòa của phiên bản đang chơi. Không nên tự áp dụng cách phân định từ trò chơi khác.",
+        "text": "Khi hai bên có cùng nhóm bài hoặc cùng điểm, cần căn cứ vào quy tắc so sánh và xử lý hòa của phiên bản đang chơi. Không nên tự áp dụng cách phân định từ trò chơi khác."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Khi xem thông tin Bài Liêng trên SUNWIN, nên đối chiếu mục nào?</strong>",
+        "text": "Khi xem thông tin Bài Liêng trên SUNWIN, nên đối chiếu mục nào?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Bạn nên xem phần quy tắc của trò chơi tương ứng và kết hợp đọc thêm hướng dẫn luật chơi cùng thông tin giới thiệu SUNWIN.",
+        "text": "Bạn nên xem phần quy tắc của trò chơi tương ứng và kết hợp đọc thêm hướng dẫn luật chơi cùng thông tin giới thiệu SUNWIN."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Làm sao giữ việc tìm hiểu game bài luôn trong giới hạn an toàn?</strong>",
+        "text": "Làm sao giữ việc tìm hiểu game bài luôn trong giới hạn an toàn?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Hãy đặt giới hạn về thời gian và ngân sách, không cố gỡ khi kết quả không như ý. Bạn cũng nên đọc mục Chơi Có Trách Nhiệm và tuân thủ quy định độ tuổi tại nơi sinh sống.",
+        "text": "Hãy đặt giới hạn về thời gian và ngân sách, không cố gỡ khi kết quả không như ý. Bạn cũng nên đọc mục Chơi Có Trách Nhiệm và tuân thủ quy định độ tuổi tại nơi sinh sống."
       }
     ]
   }
