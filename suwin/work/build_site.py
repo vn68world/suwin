@@ -25,15 +25,18 @@ PAGES = [
     ("bai-lieng.html", "Bài Liêng: Hiểu Luật, Nhận Biết Bộ Mạnh Và Cách Tính Điểm", "Tìm hiểu luật Bài Liêng, cách nhận biết Sáp, Liêng, Ảnh, Điểm và so sánh các bộ bài. Xem ví dụ tính điểm dễ hiểu, đối chiếu quy tắc từng phiên bản cụ thể!", "BÀI LIÊNG", "Bài Liêng: Luật Chơi, Thứ Tự Bộ Bài Và Cách So Điểm Chuẩn Xác"),
     ("tien-len-mien-nam.html", "Tiến Lên Miền Nam: Cách Đánh, Ghép Bộ Và Chặt Heo Đúng Luật", "Tiến Lên Miền Nam có những bộ bài nào, so sánh ra sao và khi nào chặt Heo? Xem luật chơi, cách đánh theo lượt cùng những trường hợp đặc biệt thường gặp.", "TIẾN LÊN MIỀN NAM", "Tiến Lên Miền Nam: Luật Chơi, Cách Đánh Và Quy Tắc Các Bộ Bài"),
 ]
+PAGES.append(("mau-binh.html", "Mậu Binh", "Tìm hiểu cấu trúc ba chi và quy tắc Mậu Binh.", "MẬU BINH", "Mậu Binh"))
 NAV = [(row[0], row[3]) for row in PAGES[:7]]
 FOOT = [(row[0], row[3]) for row in PAGES[7:12]]
-BLOG_PAGES = {"tai-sunwin.html", "tien-len-mien-nam.html", "bai-lieng.html"}
+BLOG_PAGES = {"mau-binh.html", "tai-sunwin.html", "tien-len-mien-nam.html", "bai-lieng.html"}
 BLOG_PARENT_LABELS = {
+    "mau-binh.html": "Game Bài SUNWIN",
     "tai-sunwin.html": "SUNWIN",
     "tien-len-mien-nam.html": "Game Bài SUNWIN",
     "bai-lieng.html": "Game Bài SUNWIN",
 }
 UPDATED = {
+    "mau-binh.html": "2026-12-31",
     "index.html": "2026-04-24",
     "game-bai.html": "2026-05-05",
     "no-hu.html": "2026-05-29",
@@ -132,7 +135,7 @@ def render_article(blocks, images, page, faq_pairs):
             answer_index=faq_pairs[i]
             question=block
             answer=blocks[answer_index]
-            question_id=f' id="{heading_id(question.get("text", "").strip())}"' if question.get('tag')=='h3' else ''
+            question_id=f' id="{heading_id(question.get("text", "").strip())}"'
             output.append(f'<details class="faq-item"><summary{question_id}>{question.get("html","")}</summary><div class="faq-answer"><p>{answer.get("html","")}</p></div></details>')
             i=answer_index+1
             continue
@@ -198,13 +201,13 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
     if file in BLOG_PAGES:
         toc_sections=[]
         current_section=None
-        for block in article["blocks"]:
+        for block_index, block in enumerate(article["blocks"]):
             tag=block.get("tag")
             heading=block.get("text","").strip()
             if tag=="h2":
                 current_section={"text":heading,"id":heading_id(heading),"children":[]}
                 toc_sections.append(current_section)
-            elif tag=="h3" and current_section:
+            elif (tag=="h3" or block_index in faq_pairs) and current_section:
                 current_section["children"].append({"text":heading,"id":heading_id(heading)})
         toc_items=[]
         for section in toc_sections:
@@ -244,12 +247,12 @@ for i, (file, fallback_title, fallback_description, label, fallback_h1) in enume
         "alt":"Banner SUNWIN với hình ảnh trò chơi bài và sắc vàng kim",
     }
     feature_url=BASE+"assets/"+feature["src"]
-    feature_type="image/webp" if feature["src"].lower().endswith(".webp") else "image/svg+xml"
+    feature_type={".webp":"image/webp", ".png":"image/png", ".jpg":"image/jpeg"}.get(Path(feature["src"]).suffix.lower(),"image/svg+xml")
     feature_alt=feature.get("alt") or title
     preload='<link rel="preload" as="image" href="assets/sunwin-banner.webp" type="image/webp" fetchpriority="high">' if is_home else ''
     if file in BLOG_PAGES and article["images"] and feature.get("anchor") == "h1" and (ROOT / "assets" / feature["src"]).is_file():
-        preload = f'<link rel="preload" as="image" href="assets/{escape(feature["src"], quote=True)}" type="image/webp" fetchpriority="high">'
-    breadcrumb = '' if is_home else (f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">Tải Sunwin</span></nav>' if file == "tai-sunwin.html" else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><a href="/game-bai">Game Bài SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label.title())}</span></nav>' if file in {"tien-len-mien-nam.html", "bai-lieng.html"} else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label)}</span></nav>')
+        preload = f'<link rel="preload" as="image" href="assets/{escape(feature["src"], quote=True)}" type="{feature_type}" fetchpriority="high">'
+    breadcrumb = '' if is_home else (f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">Tải Sunwin</span></nav>' if file == "tai-sunwin.html" else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><a href="/game-bai">Game Bài SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label.title())}</span></nav>' if file in {"tien-len-mien-nam.html", "bai-lieng.html", "mau-binh.html"} else f'<nav class="breadcrumbs" aria-label="Đường dẫn"><a href="/">SUNWIN</a><span aria-hidden="true">›</span><span aria-current="page">{escape(label)}</span></nav>')
     hero = '''<section class="hero" aria-label="SUNWIN – banner giới thiệu"><div class="hero-side hero-side-left"><a class="hero-art-link" href="https://t.me/vn123apps" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/banner-left.webp" alt="SUNWIN – hình minh họa trang trí bên trái banner" title="Banner trái SUNWIN" data-subject="Hình ảnh trang trí banner" width="500" height="817"></a></div><div class="hero-main"><a class="hero-art-link" href="https://vn123.blog/setup_pkgs/h5-download/lp.html" target="_blank" rel="nofollow noopener noreferrer"><img class="hero-banner-image" src="assets/sunwin-banner.webp" alt="Banner SUNWIN với hình ảnh trò chơi bài và sắc vàng kim" title="Banner SUNWIN" data-subject="Banner giới thiệu SUNWIN" width="713" height="600" loading="eager" fetchpriority="high" decoding="async"></a><div class="hero-downloads"><a href="https://app.adjust.com/1pi158ci?redirect=https%3A%2F%2Fvn123.blog%2Fsetup_pkgs%2FVN123-release.apk" target="_blank" rel="nofollow noopener noreferrer" aria-label="Tải SUNWIN cho Android"><img src="assets/btn-android.webp" alt="Xem hướng dẫn SUNWIN cho Android" title="SUNWIN Android" data-subject="Nút hướng dẫn Android" width="534" height="116"></a><a href="https://vn123.blog/setup_pkgs/h5-download/lp.html" target="_blank" rel="nofollow noopener noreferrer" aria-label="Tải SUNWIN cho iOS"><img src="assets/btn-ios.webp" alt="Xem hướng dẫn SUNWIN cho iOS" title="SUNWIN iOS" data-subject="Nút hướng dẫn iOS" width="534" height="116"></a></div></div><div class="hero-side hero-side-right"><a class="hero-art-link" href="https://vn123.blog/setup_pkgs/h5-download/lp.html" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/banner-right.webp" alt="SUNWIN – hình minh họa hướng dẫn nhận biết thông tin" title="Banner phải SUNWIN" data-subject="Hình ảnh trang trí banner" width="965" height="1577"></a></div></section>''' if is_home else ''
     active_header = header.replace('href="'+site_path(file)+'">', 'href="'+site_path(file)+'" aria-current="page">') if file in [f for f,_ in NAV] else header
     scroll_open = '<div class="home-scroll-frame">' if is_home else ''

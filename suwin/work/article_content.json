@@ -6762,5 +6762,331 @@
         "text": "Hãy đặt giới hạn về thời gian và ngân sách, không cố gỡ khi kết quả không như ý. Bạn cũng nên đọc mục Chơi Có Trách Nhiệm và tuân thủ quy định độ tuổi tại nơi sinh sống."
       }
     ]
+  },
+  "mau-binh.html": {
+    "source": "01-mau-binh.docx",
+    "page": "mau-binh.html",
+    "title": "Mậu Binh Là Gì? Tìm Hiểu Cấu Trúc Và Những Quy Tắc Cơ Bản",
+    "description": "Tìm hiểu cấu trúc ba chi, thứ tự bộ bài và cách đối chiếu kết quả trong Mậu Binh.",
+    "images": [
+      {
+        "src": "mau-binh-1.png",
+        "anchor": "h1",
+        "alt": "Mậu Binh: cách xếp 13 lá thành ba chi",
+        "title": "Mậu Binh – cấu trúc 5–5–3",
+        "subject": "Sơ đồ ba chi gồm 5, 5 và 3 lá bài"
+      },
+      {
+        "src": "mau-binh-2.png",
+        "anchor": "Ba chi giữ vai trò gì trong bố cục bài?",
+        "alt": "Thứ tự sức mạnh của ba chi trong Mậu Binh",
+        "title": "Xếp ba chi trong Mậu Binh",
+        "subject": "Minh họa vị trí và sức mạnh của ba chi"
+      },
+      {
+        "src": "mau-binh-3.png",
+        "anchor": "Điều gì cần xem trước khi đọc kết quả ván?",
+        "alt": "Ví dụ so chi cuối giữa đôi 8 và sám 6",
+        "title": "So sánh chi cuối trong Mậu Binh",
+        "subject": "Ví dụ đối chiếu đôi và sám ở chi ba lá"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "tag": "h1",
+        "html": "Mậu Binh Là Gì? Tìm Hiểu Cấu Trúc Và Những Quy Tắc Cơ Bản",
+        "text": "Mậu Binh Là Gì? Tìm Hiểu Cấu Trúc Và Những Quy Tắc Cơ Bản"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Mậu Binh là trò chơi dùng bài Tây, trong đó mỗi người chia bài của mình thành ba chi rồi so từng chi với người khác. Khi mới nhìn sơ đồ, bạn có thể thấy hai nhóm năm lá và một nhóm ba lá. Điều dễ nhầm là số lá trong một chi không tự cho biết chi ấy thắng hay thua. Kết quả còn phụ thuộc vào bộ bài cụ thể và cách so sánh được quy định.",
+        "text": "Mậu Binh là trò chơi dùng bài Tây, trong đó mỗi người chia bài của mình thành ba chi rồi so từng chi với người khác. Khi mới nhìn sơ đồ, bạn có thể thấy hai nhóm năm lá và một nhóm ba lá. Điều dễ nhầm là số lá trong một chi không tự cho biết chi ấy thắng hay thua. Kết quả còn phụ thuộc vào bộ bài cụ thể và cách so sánh được quy định."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Trong nhóm trò <a href=\"/game-bai\"><u>Game Bài SUNWIN</u></a>, bạn có thể bắt đầu tìm hiểu trò chơi này bằng cách tách ba câu hỏi. Một ván gồm những phần nào, các chi phải có quan hệ ra sao và kết quả được đọc theo thứ tự nào? Phần dưới dùng một cách trình bày phổ biến để minh họa. Khi tên vị trí trên màn hình khác tài liệu, hãy đối chiếu số lá và quy tắc của đúng bàn.",
+        "text": "Trong nhóm trò Game Bài SUNWIN, bạn có thể bắt đầu tìm hiểu trò chơi này bằng cách tách ba câu hỏi. Một ván gồm những phần nào, các chi phải có quan hệ ra sao và kết quả được đọc theo thứ tự nào? Phần dưới dùng một cách trình bày phổ biến để minh họa. Khi tên vị trí trên màn hình khác tài liệu, hãy đối chiếu số lá và quy tắc của đúng bàn."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Mục tiêu của một ván Mậu Binh là gì?",
+        "text": "Mục tiêu của một ván Mậu Binh là gì?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Mục tiêu của cách chơi được mô tả ở đây là sắp mười ba lá thành ba chi hợp lệ và so từng chi với chi tương ứng của đối thủ. Một chi mạnh không tự quyết định cả ván. Hai người có thể mỗi người thắng một chi, còn chi cuối cùng cần được xét riêng theo luật bàn.",
+        "text": "Mục tiêu của cách chơi được mô tả ở đây là sắp mười ba lá thành ba chi hợp lệ và so từng chi với chi tương ứng của đối thủ. Một chi mạnh không tự quyết định cả ván. Hai người có thể mỗi người thắng một chi, còn chi cuối cùng cần được xét riêng theo luật bàn."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Tài liệu <a href=\"https://www.gamevh.net/com/ftl/cms/static/guide_maubinh.jsp?language=EN\"><u>Hướng dẫn chơi Mậu Binh</u></a> mô tả một phiên bản dùng bộ bài 52 lá, mỗi người nhận 13 lá. Tài liệu gọi hai chi năm lá là chi đầu và chi thứ hai, còn chi cuối có ba lá. Tên gọi này giúp hiểu sơ đồ trong tài liệu. Nếu một giao diện khác đánh số theo hướng ngược lại, đừng chỉ dựa vào chữ đầu hay cuối để ghép vị trí.",
+        "text": "Tài liệu Hướng dẫn chơi Mậu Binh mô tả một phiên bản dùng bộ bài 52 lá, mỗi người nhận 13 lá. Tài liệu gọi hai chi năm lá là chi đầu và chi thứ hai, còn chi cuối có ba lá. Tên gọi này giúp hiểu sơ đồ trong tài liệu. Nếu một giao diện khác đánh số theo hướng ngược lại, đừng chỉ dựa vào chữ đầu hay cuối để ghép vị trí."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Hãy hình dung hai người đều có ba chi hợp lệ. Người thứ nhất thắng chi đầu, người thứ hai thắng chi giữa. Lúc này chưa thể kết luận người thắng cả lượt chỉ từ hai kết quả đã thấy. Cần đọc tiếp chi còn lại và kiểm tra xem bàn có quy định riêng cho trường hợp bằng nhau hoặc bộ bài đặc biệt hay không.",
+        "text": "Hãy hình dung hai người đều có ba chi hợp lệ. Người thứ nhất thắng chi đầu, người thứ hai thắng chi giữa. Lúc này chưa thể kết luận người thắng cả lượt chỉ từ hai kết quả đã thấy. Cần đọc tiếp chi còn lại và kiểm tra xem bàn có quy định riêng cho trường hợp bằng nhau hoặc bộ bài đặc biệt hay không."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Ba chi giữ vai trò gì trong bố cục bài?",
+        "text": "Ba chi giữ vai trò gì trong bố cục bài?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Ba chi là ba nhóm lá bài có vị trí xác định. Hai nhóm có năm lá, nhóm còn lại có ba lá. Khi đọc một sơ đồ, có thể ghi số lá bên cạnh từng vị trí trước, sau đó mới xem tên bộ bài. Cách này giúp tránh nhầm giữa số lượng lá và sức mạnh của tổ hợp.",
+        "text": "Ba chi là ba nhóm lá bài có vị trí xác định. Hai nhóm có năm lá, nhóm còn lại có ba lá. Khi đọc một sơ đồ, có thể ghi số lá bên cạnh từng vị trí trước, sau đó mới xem tên bộ bài. Cách này giúp tránh nhầm giữa số lượng lá và sức mạnh của tổ hợp."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            [
+              {
+                "html": "<strong>Vị trí theo tài liệu minh họa</strong>",
+                "text": "Vị trí theo tài liệu minh họa"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Số lá</strong>",
+                "text": "Số lá"
+              }
+            ],
+            [
+              {
+                "html": "<strong>Điều cần đối chiếu</strong>",
+                "text": "Điều cần đối chiếu"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Chi đầu",
+                "text": "Chi đầu"
+              }
+            ],
+            [
+              {
+                "html": "5",
+                "text": "5"
+              }
+            ],
+            [
+              {
+                "html": "Tổ hợp năm lá ở vị trí đầu",
+                "text": "Tổ hợp năm lá ở vị trí đầu"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Chi thứ hai",
+                "text": "Chi thứ hai"
+              }
+            ],
+            [
+              {
+                "html": "5",
+                "text": "5"
+              }
+            ],
+            [
+              {
+                "html": "Tổ hợp năm lá ở vị trí giữa",
+                "text": "Tổ hợp năm lá ở vị trí giữa"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "html": "Chi cuối",
+                "text": "Chi cuối"
+              }
+            ],
+            [
+              {
+                "html": "3",
+                "text": "3"
+              }
+            ],
+            [
+              {
+                "html": "Tổ hợp ba lá ở vị trí cuối",
+                "text": "Tổ hợp ba lá ở vị trí cuối"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Vai trò của từng chi trong một ván bài",
+        "text": "Vai trò của từng chi trong một ván bài"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Chi đầu và chi thứ hai đều dùng năm lá, nhưng chúng không thể tùy ý đổi tên sau khi đã xác nhận bố cục. Chi cuối chỉ có ba lá nên không thể tạo một tổ hợp cần đủ năm lá. Chẳng hạn, ba lá liên tiếp chưa phải một sảnh năm lá theo cách phân loại trong tài liệu trên.",
+        "text": "Chi đầu và chi thứ hai đều dùng năm lá, nhưng chúng không thể tùy ý đổi tên sau khi đã xác nhận bố cục. Chi cuối chỉ có ba lá nên không thể tạo một tổ hợp cần đủ năm lá. Chẳng hạn, ba lá liên tiếp chưa phải một sảnh năm lá theo cách phân loại trong tài liệu trên."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Khi nhìn một hình bài đã được xếp, hãy đọc từng nhóm như một đơn vị. Nếu hai nhóm năm lá nằm gần nhau trên màn hình, đường phân cách hoặc nhãn vị trí sẽ giúp xác định nhóm nào đang được nói tới. Một ảnh cắt mất phần nhãn có thể khiến người đọc gán nhầm chi giữa thành chi đầu.",
+        "text": "Khi nhìn một hình bài đã được xếp, hãy đọc từng nhóm như một đơn vị. Nếu hai nhóm năm lá nằm gần nhau trên màn hình, đường phân cách hoặc nhãn vị trí sẽ giúp xác định nhóm nào đang được nói tới. Một ảnh cắt mất phần nhãn có thể khiến người đọc gán nhầm chi giữa thành chi đầu."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h3",
+        "html": "Quan hệ giữa ba chi theo luật so sánh",
+        "text": "Quan hệ giữa ba chi theo luật so sánh"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Theo cách sắp xếp trong tài liệu minh họa, chi đứng trước phải mạnh hơn chi đứng sau. Đây là quan hệ giữa các chi trong cùng một bộ bài. Nó khác với phép so sánh giữa hai người ở cùng vị trí. Một bố cục có thể trông mạnh ở chi cuối nhưng vẫn không hợp lệ nếu thứ tự sức mạnh bị đảo.",
+        "text": "Theo cách sắp xếp trong tài liệu minh họa, chi đứng trước phải mạnh hơn chi đứng sau. Đây là quan hệ giữa các chi trong cùng một bộ bài. Nó khác với phép so sánh giữa hai người ở cùng vị trí. Một bố cục có thể trông mạnh ở chi cuối nhưng vẫn không hợp lệ nếu thứ tự sức mạnh bị đảo."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Nếu đọc sơ đồ từ phía chi ba lá, số lá lần lượt là 3, 5 và 5. Đọc theo chiều ngược lại, thứ tự hiển thị là 5, 5 và 3. Hai cách đọc có thể mô tả cùng một bố cục. Hãy đối chiếu nhãn từng chi với sơ đồ của bàn trước khi so sức mạnh.",
+        "text": "Nếu đọc sơ đồ từ phía chi ba lá, số lá lần lượt là 3, 5 và 5. Đọc theo chiều ngược lại, thứ tự hiển thị là 5, 5 và 3. Hai cách đọc có thể mô tả cùng một bố cục. Hãy đối chiếu nhãn từng chi với sơ đồ của bàn trước khi so sức mạnh."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Thứ tự so sánh các chi phụ thuộc luật nào?",
+        "text": "Thứ tự so sánh các chi phụ thuộc luật nào?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Trong ví dụ dùng thứ hạng bài năm lá, bộ 2–2–2–7–7 là cù lũ, còn 8–8–3–5–9 là một đôi. Cù lũ đứng trên một đôi dù đôi tám có hạng cao hơn đôi bảy. Khi xét chi ba lá, hãy đọc riêng các tổ hợp được phép cho chi ấy.",
+        "text": "Trong ví dụ dùng thứ hạng bài năm lá, bộ 2–2–2–7–7 là cù lũ, còn 8–8–3–5–9 là một đôi. Cù lũ đứng trên một đôi dù đôi tám có hạng cao hơn đôi bảy. Khi xét chi ba lá, hãy đọc riêng các tổ hợp được phép cho chi ấy."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Ví dụ, một người có đôi ở chi cuối. Để biết chi ấy thắng hay thua, cần xem chi cuối của người đối diện và quy tắc so sánh các lá còn lại. Việc người đó có thùng ở chi đầu không thay đổi tên tổ hợp của chi cuối. Đây là hai phép đọc khác nhau dù cùng xuất hiện trong một ván.",
+        "text": "Ví dụ, một người có đôi ở chi cuối. Để biết chi ấy thắng hay thua, cần xem chi cuối của người đối diện và quy tắc so sánh các lá còn lại. Việc người đó có thùng ở chi đầu không thay đổi tên tổ hợp của chi cuối. Đây là hai phép đọc khác nhau dù cùng xuất hiện trong một ván."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Một số tài liệu còn nêu các bộ đặc biệt được xử lý riêng. Khi gặp tên như sảnh rồng, cần xem định nghĩa đầy đủ của phiên bản đang đọc. Không nên suy từ tên gọi rằng mọi bàn đều áp dụng cùng cách xử lý. Nếu điều khoản đặc biệt chưa được nêu, hãy giữ kết luận ở mức chưa xác định.",
+        "text": "Một số tài liệu còn nêu các bộ đặc biệt được xử lý riêng. Khi gặp tên như sảnh rồng, cần xem định nghĩa đầy đủ của phiên bản đang đọc. Không nên suy từ tên gọi rằng mọi bàn đều áp dụng cùng cách xử lý. Nếu điều khoản đặc biệt chưa được nêu, hãy giữ kết luận ở mức chưa xác định."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Giả sử hai người có bố cục hợp lệ theo cùng một luật. Ở một vị trí, người A có đôi còn người B có sám. Nếu bảng xếp sám trên đôi, B đứng trên ở vị trí ấy. Kết quả của hai vị trí còn lại vẫn cần xét riêng. Ví dụ chỉ minh họa cách đọc bảng thứ hạng.",
+        "text": "Giả sử hai người có bố cục hợp lệ theo cùng một luật. Ở một vị trí, người A có đôi còn người B có sám. Nếu bảng xếp sám trên đôi, B đứng trên ở vị trí ấy. Kết quả của hai vị trí còn lại vẫn cần xét riêng. Ví dụ chỉ minh họa cách đọc bảng thứ hạng."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Ví dụ giả định theo thứ tự trong bảng: chi đầu có 2 chuồn, 2 rô, 2 cơ, 7 chuồn, 7 rô; chi thứ hai có 8 chuồn, 8 rô, 3 cơ, 5 bích, 9 chuồn; chi cuối có át cơ, già rô, 4 chuồn. Hai chi năm lá lần lượt là cù lũ và một đôi, còn chi ba lá là bài cao. So từng vị trí theo luật của tài liệu minh họa để kiểm tra thứ tự.",
+        "text": "Ví dụ giả định theo thứ tự trong bảng: chi đầu có 2 chuồn, 2 rô, 2 cơ, 7 chuồn, 7 rô; chi thứ hai có 8 chuồn, 8 rô, 3 cơ, 5 bích, 9 chuồn; chi cuối có át cơ, già rô, 4 chuồn. Hai chi năm lá lần lượt là cù lũ và một đôi, còn chi ba lá là bài cao. So từng vị trí theo luật của tài liệu minh họa để kiểm tra thứ tự."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Điều gì cần xem trước khi đọc kết quả ván?",
+        "text": "Điều gì cần xem trước khi đọc kết quả ván?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Một bảng kết quả thường cần được đọc theo vị trí tương ứng. Hãy kiểm tra tên chi, tổ hợp được hiển thị và kết quả so sánh của từng cặp. Nếu hai chi có cùng loại tổ hợp, có thể cần đối chiếu thêm giá trị các lá theo quy định. Chỉ thấy cùng chữ đôi chưa đủ để kết luận hòa.",
+        "text": "Một bảng kết quả thường cần được đọc theo vị trí tương ứng. Hãy kiểm tra tên chi, tổ hợp được hiển thị và kết quả so sánh của từng cặp. Nếu hai chi có cùng loại tổ hợp, có thể cần đối chiếu thêm giá trị các lá theo quy định. Chỉ thấy cùng chữ đôi chưa đủ để kết luận hòa."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Sau đó mới xem quy định tổng hợp kết quả của cả ván. Trường hợp có chi hòa hoặc có bộ đặc biệt cần đọc riêng. Bảng ghi một chi thắng không đồng nghĩa với việc toàn bộ ván đã được quyết định. Nếu thông tin trên màn hình thiếu một chi, hãy tìm bản ghi đầy đủ trước khi kết luận.",
+        "text": "Sau đó mới xem quy định tổng hợp kết quả của cả ván. Trường hợp có chi hòa hoặc có bộ đặc biệt cần đọc riêng. Bảng ghi một chi thắng không đồng nghĩa với việc toàn bộ ván đã được quyết định. Nếu thông tin trên màn hình thiếu một chi, hãy tìm bản ghi đầy đủ trước khi kết luận."
+      },
+      {
+        "type": "quote",
+        "tag": "blockquote",
+        "html": "Khi đối chiếu hai sơ đồ, hãy ghi tên và số lá của từng chi trước. Nếu tên gọi khác nhau, dùng vị trí và định nghĩa trong tài liệu để ghép đúng nhóm, rồi mới đọc kết quả so sánh.",
+        "text": "Khi đối chiếu hai sơ đồ, hãy ghi tên và số lá của từng chi trước. Nếu tên gọi khác nhau, dùng vị trí và định nghĩa trong tài liệu để ghép đúng nhóm, rồi mới đọc kết quả so sánh."
+      },
+      {
+        "type": "paragraph",
+        "tag": "h2",
+        "html": "Giải đáp câu hỏi thường gặp về Mậu Binh",
+        "text": "Giải đáp câu hỏi thường gặp về Mậu Binh"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Ba lá liên tiếp ở chi cuối có phải là sảnh năm lá không?</strong>",
+        "text": "Ba lá liên tiếp ở chi cuối có phải là sảnh năm lá không?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Không. Sảnh năm lá đòi hỏi đủ năm lá theo định nghĩa của tài liệu đang dùng. Ba lá liên tiếp chỉ mô tả một đặc điểm của nhóm ba lá và không tự tạo thành tổ hợp năm lá.",
+        "text": "Không. Sảnh năm lá đòi hỏi đủ năm lá theo định nghĩa của tài liệu đang dùng. Ba lá liên tiếp chỉ mô tả một đặc điểm của nhóm ba lá và không tự tạo thành tổ hợp năm lá."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Hai chi cùng có đôi thì có chắc kết quả hòa không?</strong>",
+        "text": "Hai chi cùng có đôi thì có chắc kết quả hòa không?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Chưa chắc. Cần đối chiếu giá trị các lá tạo đôi và những lá còn lại nếu luật có yêu cầu. Tên tổ hợp giống nhau mới là bước nhận diện ban đầu.",
+        "text": "Chưa chắc. Cần đối chiếu giá trị các lá tạo đôi và những lá còn lại nếu luật có yêu cầu. Tên tổ hợp giống nhau mới là bước nhận diện ban đầu."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Nếu tên chi đầu và chi cuối bị đảo trên hai sơ đồ thì sao?</strong>",
+        "text": "Nếu tên chi đầu và chi cuối bị đảo trên hai sơ đồ thì sao?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Hãy kiểm tra số lá và vị trí mà mỗi tài liệu dùng. Sau khi xác định nhóm tương ứng, mới so quy tắc mạnh yếu. Đừng ghép hai chi chỉ vì cùng mang tên đầu.",
+        "text": "Hãy kiểm tra số lá và vị trí mà mỗi tài liệu dùng. Sau khi xác định nhóm tương ứng, mới so quy tắc mạnh yếu. Đừng ghép hai chi chỉ vì cùng mang tên đầu."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "<strong>Bộ đặc biệt có luôn được xử lý giống ba chi thông thường không?</strong>",
+        "text": "Bộ đặc biệt có luôn được xử lý giống ba chi thông thường không?"
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Không thể kết luận như vậy từ tên bộ bài. Một số tài liệu mô tả trường hợp đặc biệt với điều kiện riêng. Hãy kiểm tra định nghĩa và cách xử lý của bàn cụ thể.",
+        "text": "Không thể kết luận như vậy từ tên bộ bài. Một số tài liệu mô tả trường hợp đặc biệt với điều kiện riêng. Hãy kiểm tra định nghĩa và cách xử lý của bàn cụ thể."
+      },
+      {
+        "type": "paragraph",
+        "tag": "p",
+        "html": "Khi đã nhận ra ba chi và cách đọc từng cặp, bạn có thể tìm hiểu tiếp phần <a href=\"/huong-dan-choi-mau-binh/\"><u>Hướng dẫn chơi Mậu Binh</u></a> để phân biệt việc sắp bài với việc đọc kết quả. Với trường hợp chưa rõ, ưu tiên quy tắc của phiên bản đang xem.",
+        "text": "Khi đã nhận ra ba chi và cách đọc từng cặp, bạn có thể tìm hiểu tiếp phần Hướng dẫn chơi Mậu Binh để phân biệt việc sắp bài với việc đọc kết quả. Với trường hợp chưa rõ, ưu tiên quy tắc của phiên bản đang xem."
+      }
+    ]
   }
 }
